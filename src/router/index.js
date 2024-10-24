@@ -1,25 +1,52 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
+import Layout from "../views/layout.vue";
+import PrivacyPolicy from "../views/PrivacyPolicy/PrivacyPolicy.vue";
+import Sql from "../views/Sql/sql.vue";
+import Mm from "../views/Mm/mm.vue";
+import Rdf from "../views/Rdf/Rdf.vue";
+import Im from "../views/Im/im.vue";
 
 const routes = [
   {
     path: '/',
-    name: 'home',
-    component: HomeView
+    name: 'layout',
+    redirect: { path: "/start" },
+    component: Layout,
+    children: [
+      {
+        path: '/start',
+        component: HomeView
+      },
+      {
+        path: '/sql',
+        component: Sql
+      },
+      {
+        path: '/mm',
+        component: Mm
+      },
+      {
+        path: '/rdf',
+        component: Rdf
+      },
+      {
+        path: '/im',
+        component: Im
+      },
+    ]
   },
   {
-    path: '/about',
-    name: 'about',
-    // route level code-splitting
-    // this generates a separate chunk (about.[hash].js) for this route
-    // which is lazy-loaded when the route is visited.
-    component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
-  }
+    path: '/privacyPolicy',
+    name: 'PrivacyPolicy',
+    component: PrivacyPolicy
+  },
+  
 ]
 
 const router = createRouter({
-  history: createWebHashHistory(),
-  routes
+  routes,
+  history: createWebHashHistory()
 })
 
 export default router
