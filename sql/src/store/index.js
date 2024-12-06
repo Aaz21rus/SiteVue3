@@ -15,10 +15,19 @@ export default createStore({
     }, 
     TITELS : (state) => {
       if (state.page != 'start') {
+        if (state.lang == 'ru') {
+          return [
+            'nitros',
+            'About',
+            'Download',
+            'Documentation',
+            'Contacts',
+            'Русский',
+          ]          
+        }
         return [
           'nitros',
           'About',
-          'Documentation',
           'Download',
           'Contacts',
           'Русский',

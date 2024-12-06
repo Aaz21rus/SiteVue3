@@ -15,13 +15,13 @@
               src="../../assets/NitrosData.png"
             ></v-img>
           </a>
-          <a href="#" class="text-body-2"> 
-            NitrosBase
-          </a>
+          <div class="text-body-2"> 
+            +7(495)101-43-24
+          </div>
         </v-col>
         <v-col cols="4" class="d-flex justify-center align-end">
           <a href="https://nitrosdata.com/" target="_blank"> 
-            <p class="text-body-2">© 2017-2024 NitrosData</p>
+            <p class="text-body-2">© 2017-2025 NitrosData</p>
           </a>
         </v-col>
         <v-col cols="4" class="d-flex justify-end">
@@ -45,7 +45,7 @@
               ></v-img>
             </a>
             <div class="d-flex flex-column">
-              <p  class="text-center" style="font-size: 12px">Деятельность осуществляется при грантовой поддержке Фонда "Сколково"</p>
+              <!-- <p  class="text-center" style="font-size: 12px">Деятельность осуществляется при грантовой поддержке Фонда "Сколково"</p> -->
               <a href="mailto:support@nitrosbase.com" class="text-body-2 text-center">
                 support@nitrosbase.com
               </a>

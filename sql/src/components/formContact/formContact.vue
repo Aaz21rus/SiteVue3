@@ -2,6 +2,8 @@
   <div class="contacts pa-0">
 		<v-row>
 			<v-col class="pt-0">
+        <h1 v-if="lang == 'ru'" id="price" class="mb-3 font-weight-thin text-red">Преобритение ПО NitrosBase SQL</h1>
+        <h1 v-if="lang == 'en'" id="price" class="mb-3 font-weight-thin text-red">Purchasing NitrosBase SQL Software</h1>
 				<p v-if="lang == 'ru'" class="font-weight-thin">Стоимость ПО определяется по запросу клиента, в зависимости от запрашиваемых характеристик. По вопросу приобртения ПО NitrosBase SQL просьба связаться с нами по E-Mail sales@nitrosbase.ru или заполнить форму ниже.</p>
 				<p v-if="lang == 'en'" class="font-weight-thin">The cost of software is determined at the request of the client, depending on the requested characteristics. To purchase NitrosBase Multimodel software, please contact us by E-Mail sales@nitrosbase.ru or fill out the form below.</p>
 			</v-col>

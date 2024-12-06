@@ -1,0 +1,70 @@
+.bg-dblue {
+    background: #306996;
+}
+.backV {
+    padding-left: 48px;
+    background-image: url("../../assets/v.svg");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 12px;
+}
+.backDot {
+    padding-left: 20px;
+    background-image: url("../../assets/redDot.svg");
+    background-position: left top 9px;
+    background-repeat: no-repeat;
+}
+.bg-lgrey {
+    background-color: #F5F5F5;
+}
+.line {
+    border-bottom: 1px solid #C4C4C4;
+    padding-bottom: 50px;
+}
+
+.color {
+    border-radius: 2px;
+    margin-right: 16px;
+    width: 32px;
+    height: 15px;
+}
+
+.red {
+    background: #FF5512;
+}
+
+.blue {
+    background: #306996;
+}
+
+.gray {
+    background: #B8BAC4;
+}
+
+.reliability {
+    background-image: url("../../assets/sql/bg3.svg");
+    background-position: left 19% center;
+    background-repeat: no-repeat;
+    background-size: 34%;
+}
+
+.scale {
+    background-image: url("../../assets/sql/bg4.svg");
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: 50%;
+}
+
+.unicode {
+    background-image: url("../../assets/sql/bg5.svg");
+    background-position: left 15% center;
+    background-repeat: no-repeat;
+    background-size: 40%;
+}
+
+.extension {
+    background-image: url("../../assets/sql/bg6.svg");
+    background-position: right 8% center;
+    background-repeat: no-repeat;
+    background-size: 46%;
+}

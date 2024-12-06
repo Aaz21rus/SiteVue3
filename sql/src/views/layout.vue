@@ -12,7 +12,7 @@
 import HeaderComp from "../components/HeaderComp/HeaderComp.vue";
 import FoterComp from "../components/FooterComp/FooterComp.vue"
 import "./HomeView.scss";
-import { mapGetters, mapActions, mapState } from "vuex";
+import { mapGetters, mapState } from "vuex";
 export default {
   name: "layout",
   components: {
@@ -20,6 +20,8 @@ export default {
       FoterComp
   },
   mounted() {
+    console.log('$router', this.$router);
+    
     // this.$router.push('/start')
   },
   computed: {

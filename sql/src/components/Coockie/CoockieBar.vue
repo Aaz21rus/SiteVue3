@@ -10,7 +10,7 @@
   >
     <p>
         This website uses cookies to give you the best possible user experience. By continuing to use the website without changing your browser settings you agree to the use of cookies. For further information on cookies, please read our        
-        <a href="#" @click="$router.push('/privacyPolicy')"> privacy policy.</a> 
+        <a href="#" @click.prevent="$router.push('/privacyPolicy')"> privacy policy.</a> 
     </p>
     <v-btn @click="acceptCookie()">Agree</v-btn>
   </v-navigation-drawer>

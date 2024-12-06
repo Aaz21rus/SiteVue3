@@ -1,57 +1,78 @@
-import { createRouter, createWebHashHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
+import { createRouter, createWebHashHistory, createWebHistory} from 'vue-router'
 import Layout from "../views/layout.vue";
 import PrivacyPolicy from "../views/PrivacyPolicy/PrivacyPolicy.vue";
 import Sql from "../views/Sql/sql.vue";
-import Mm from "../views/Mm/mm.vue";
-import Rdf from "../views/Rdf/Rdf.vue";
-import Im from "../views/Im/im.vue";
 import Docs from "../views/Docs/index.vue";
 
-const routes = [
-  {
-    path: '/',
-    name: 'layout',
-    redirect: { path: "/sql" },
-    component: Layout,
-    children: [
-      {
-        path: '/start',
-        component: HomeView
-      },
-      {
-        path: '/sql',
-        component: Sql
-      },
-      {
-        path: '/mm',
-        component: Mm
-      },
-      {
-        path: '/rdf',
-        component: Rdf
-      },
-      {
-        path: '/im',
-        component: Im
-      },
-      {
-        path: '/docs',
-        component: Docs
-      },
-    ]
-  },
-  {
-    path: '/privacyPolicy',
-    name: 'PrivacyPolicy',
-    component: PrivacyPolicy
-  },
+// const routes = [  
+//   {
+//     path: '/',
+//     name: 'layout',
+//     redirect: { path: "/sql" },
+//     component: Layout,
+//     children: [
+//       {
+//         path: '/start',
+//         component: HomeView
+//       },
+//       {
+//         path: '/sql',
+//         component: Sql
+//       },
+//       {
+//         path: '/mm',
+//         component: Mm
+//       },
+//       {
+//         path: '/rdf',
+//         component: Rdf
+//       },
+//       {
+//         path: '/im',
+//         component: Im
+//       },
+//       {
+//         path: '/docs',
+//         component: Docs
+//       },
+//     ]
+//   },
+//   {
+//     path: '/privacyPolicy',
+//     name: 'PrivacyPolicy',
+//     component: PrivacyPolicy
+//   },
   
-]
+// ]
 
 const router = createRouter({
-  routes,
-  history: createWebHashHistory()
+  // history: createWebHashHistory(),
+  // history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(),
+  routes : [  
+    {
+      path: '/',
+      name: 'app',
+      component: Layout,
+      children: [
+        {
+          name: 'Sql',
+          path: '',
+          component: Sql
+        },
+        {
+          name: 'Docs',
+          path: '/docs',
+          component: Docs
+        },
+      ]
+    },
+    {
+      path: '/privacyPolicy',
+      name: 'PrivacyPolicy',
+      component: PrivacyPolicy
+    },   
+  ],
 })
 
 export default router

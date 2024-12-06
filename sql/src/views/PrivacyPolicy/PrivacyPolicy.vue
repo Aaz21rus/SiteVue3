@@ -165,7 +165,7 @@
     </v-row>
   </v-main>
   <footer class="d-flex bg-footer">
-      <FooterComp />
+      <FooterComp class="w-100"/>
   </footer>
 </template>
 

@@ -109,8 +109,7 @@
                   </v-card-actions>
                 </v-card>
               </v-dialog>
-            </v-btn>            
-                      
+            </v-btn>  
             <v-btn 
              v-if="n == 'Download' && GET_PAGE != 'start'"
             >
@@ -427,7 +426,7 @@ export default {
     },
     goTop() {
       window.scrollTo(0, 0);
-      this.$router.push('/sql')
+      this.$router.push('/')
     },
     getHref() {
       return 'NBSQL25-GRA-095.pdf';
