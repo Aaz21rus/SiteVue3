@@ -31,7 +31,7 @@
                 v-if="GET_PAGE == 'sql'"
                 width="200"
                 height="50"           
-                src="../../assets/block1.svg"
+                src="../../assets/NitrosData.png"
               ></v-img>
               <v-img
                 v-if="GET_PAGE == 'mm'"
@@ -145,6 +145,18 @@
                         hide-details
                         bg-color="white"
                       ></v-text-field>
+                      <!-- <v-text-field
+                        :class="{ 'active-label': isLabelActive }"
+                        density="compact"
+                        variant="outlined"
+                        v-model="emailDown"
+                        :counter="10"
+                        :label="isLabelActive ? 'Password incorrect' : 'Password'"
+                        :rules="passRules"
+                        required
+                        hide-details
+                        bg-color="white"
+                      ></v-text-field> -->
                     </v-col>
                     <v-checkbox
                       v-model="checkbox"
@@ -153,8 +165,9 @@
                       class="my-checkbox px-3"
                     ></v-checkbox>                        
                     <v-col>
-                      <v-btn :disabled = disableBtnDown v-if="lang == 'en'" type="submit" @click="SentMailDown()">Sent</v-btn>
+                      <v-btn :disabled = disableBtnDown v-if="lang == 'en'" type="submit" @click="SentMailDown()">Send</v-btn>
                       <v-btn :disabled = disableBtnDown v-if="lang == 'ru'" type="submit" @click="SentMailDown()">Отправить</v-btn>
+                      <!-- <v-btn type="submit" @click="downLoadFile()">Загрузить</v-btn> -->
                     </v-col>
                   </v-row>
                 </div>
@@ -173,7 +186,7 @@
                       <v-spacer></v-spacer>
                       <v-btn
                         text="Вернуться на главную страницу"
-                        @click="isActive.value = false"
+                        @click="isActive.value = false, closeModal()"
                       ></v-btn>
                     </v-card-actions>
                   </v-card>
@@ -185,7 +198,7 @@
                       <v-spacer></v-spacer>                      
                       <v-btn
                         text="Back to home page"
-                        @click="isActive.value = false"
+                        @click="isActive.value = false, closeModal()"
                       ></v-btn>
                     </v-card-actions>
                   </v-card>
@@ -288,7 +301,7 @@
                       class="my-checkbox px-3"
                     ></v-checkbox>                        
                     <v-col>
-                      <v-btn :disabled = disableBtn v-if="lang == 'en'" type="submit" @click="SentMail()">Sent</v-btn>
+                      <v-btn :disabled = disableBtn v-if="lang == 'en'" type="submit" @click="SentMail()">Send</v-btn>
                       <v-btn :disabled = disableBtn v-if="lang == 'ru'" type="submit" @click="SentMail()">Отправить</v-btn>
                     </v-col>
                   </v-row>
@@ -308,7 +321,7 @@
                       <v-spacer></v-spacer>
                       <v-btn
                         text="Вернуться на главную страницу"
-                        @click="isActive.value = false"
+                        @click="isActive.value = false, closeModal()"
                       ></v-btn>
                     </v-card-actions>
                   </v-card>
@@ -320,7 +333,7 @@
                       <v-spacer></v-spacer>
                       <v-btn
                         text="Back to home page"
-                        @click="isActive.value = false"
+                        @click="isActive.value = false,closeModal()"
                       ></v-btn>
                     </v-card-actions>
                   </v-card>
@@ -380,6 +393,7 @@ export default {
   },
   data() {
     return {
+      isLabelActive: false,
       down: false,
       isActive: false,
       checkbox: false,
@@ -415,16 +429,66 @@ export default {
         },
       ],
       message: '',
-      emits: ['chageLang']
+      emits: ['chageLang'],
+      passRules: [
+        value => {
+          console.log('rul',value);
+          
+          if (value) return true
+          return 'Password is requred.'
+        },
+      ]
     }
   },
   methods: {
     ...mapActions(['SET_LANG','setPage']),
+    downLoadFile() {
+      const correctPassword = atob("ZmlsZV9OYmFzZQ==");
+      console.log(btoa(this.emailDown));
+      console.log(correctPassword);
+      if (this.emailDown === correctPassword) {
+        // console.log(btoa("file_Nbase"));
+        // Путь к файлу в assets
+        const filePath = '/NBSQL25-ADM-037.pdf';
+        
+        // Создаем ссылку на файл
+        const link = document.createElement('a');
+        link.href = filePath;
+        
+        // Указываем атрибут download с именем файла
+        link.download = 'NBSQL25-ADM-037.pdf';
+        
+        // Добавляем ссылку в DOM и эмулируем клик
+        document.body.appendChild(link);
+        link.click();
+        
+        // Удаляем ссылку из DOM
+        document.body.removeChild(link);
+        this.isLabelActive = false;
+      } else {
+        this.isLabelActive = true;
+      }      
+    },
+    closeModal() {      
+      // console.log('closeModal');      
+      this.downloadSent = false
+      this.contacts = false
+      let int2 = setInterval(()=> {
+        // console.log('closeModal INT2');
+        if (document.querySelector('html').scrollTop > 0) {
+          document.querySelector('html').scrollTop = 0
+          clearInterval(int2)
+        } else {
+          clearInterval(int2)
+        }
+      },10)
+    },
     changeLang() {
       console.log('ch_lng');
       this.SET_LANG()
     },
     goTop() {
+      console.log('goTop',window.scrollY);
       window.scrollTo(0, 0);
       this.$router.push('/')
     },
@@ -456,13 +520,14 @@ export default {
        })
        .catch((error) => {
          console.log(error.message);
+        //  this.isActive = true 
        });
     },
     SentMailDown() {
-      // console.log('SentMail Mail: ', this.email);
+      // console.log('SentMail Mail:');
       // console.log('SentMail Name: ', this.firstname);
       // console.log('SentMail Message: ', this.message);
-      let url = 'https://nitrosdataapi.nitrosbase.com/API/SendDownloadMail2'
+      let url = 'https://nitrosdataapi.nitrosbase.com/API/SendDownloadMail'
       const headers = {
         'Content-Type': 'application/x-www-form-urlencoded'
       }
@@ -478,7 +543,7 @@ export default {
        })
        .catch((error) => {
          console.log(error.message);  
-        //  this.down = true       
+        //  this.down = true
        });
     }
   }
@@ -486,5 +551,13 @@ export default {
 </script>
 
 <style>
+  /* Стандартный цвет */
+  .v-text-field .v-label {
+    color: rgba(0, 0, 0, 0.6); /* Цвет по умолчанию в Vuetify */
+  }
 
+  /* Активный цвет (применяется при isLabelActive = true) */
+  .v-text-field.active-label .v-label {
+    color: red !important; /* Яркий цвет для примера */
+  }
 </style>

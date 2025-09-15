@@ -21,7 +21,7 @@
         </v-col>
         <v-col cols="4" class="d-flex justify-center align-end">
           <a href="https://nitrosdata.com/" target="_blank"> 
-            <p class="text-body-2">© 2017-2025 NitrosData</p>
+            <p class="text-body-2 acolor">© 2017-2025 NitrosData</p>
           </a>
         </v-col>
         <v-col cols="4" class="d-flex justify-end">
@@ -46,7 +46,7 @@
             </a>
             <div class="d-flex flex-column">
               <!-- <p  class="text-center" style="font-size: 12px">Деятельность осуществляется при грантовой поддержке Фонда "Сколково"</p> -->
-              <a href="mailto:support@nitrosbase.com" class="text-body-2 text-center">
+              <a href="mailto:support@nitrosbase.com" class="text-body-2 text-center acolor ">
                 support@nitrosbase.com
               </a>
             </div>
@@ -77,5 +77,7 @@ export default {
 </script>
 
 <style>
-
+.acolor {
+  color: black;
+}
 </style>

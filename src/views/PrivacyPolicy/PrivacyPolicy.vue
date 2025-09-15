@@ -1,7 +1,7 @@
 <template>
   <v-main>
     <v-row class="d-flex justify-center pt-10">
-        <v-col cols="8">
+        <v-col cols="8">            
             <h1 class="text-h4">
                 Website Privacy Policy
             </h1>

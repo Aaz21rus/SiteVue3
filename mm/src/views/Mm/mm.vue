@@ -28,6 +28,13 @@
           </v-row>
         </v-col>
       </v-row>
+      <v-row v-if="GET_LANG == 'ru'" class="d-flex justify-center">
+        <v-col cols="8" class="py-16 px-0">
+          <p>
+            СУБД NitrosBase включена в Реестр Российского ПО. Реестровая запись №4452 от 16.04.2018 Произведена на основании приказа Министерства цифрового развития, связи и массовых коммуникаций Российской Федерации от 12.04.2018 №157
+          </p>
+        </v-col>
+      </v-row>
       <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">
           <h1 v-if="GET_LANG == 'ru'" class="text-black text-h5 mb-5">Сравнение NitrosBase с графовой СУБД</h1>
@@ -123,6 +130,7 @@
           </v-row>          
         </v-col>
       </v-row>
+      
       <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">              
           <h1 v-if="GET_LANG == 'ru'" class="text-h4">Архитектура</h1>

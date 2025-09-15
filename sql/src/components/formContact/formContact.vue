@@ -1,10 +1,10 @@
 <template>
-  <div class="contacts pa-0">
+  <div class="contactsW pa-0">
 		<v-row>
 			<v-col class="pt-0">
-        <h1 v-if="lang == 'ru'" id="price" class="mb-3 font-weight-thin text-red">Преобритение ПО NitrosBase SQL</h1>
-        <h1 v-if="lang == 'en'" id="price" class="mb-3 font-weight-thin text-red">Purchasing NitrosBase SQL Software</h1>
-				<p v-if="lang == 'ru'" class="font-weight-thin">Стоимость ПО определяется по запросу клиента, в зависимости от запрашиваемых характеристик. По вопросу приобртения ПО NitrosBase SQL просьба связаться с нами по E-Mail sales@nitrosbase.ru или заполнить форму ниже.</p>
+        <h1 v-if="lang == 'ru'" id="price" class="mb-3 font-weight-thin text-red">Приобретение ПО NitrosBase</h1>
+        <h1 v-if="lang == 'en'" id="price" class="mb-3 font-weight-thin text-red">Purchasing NitrosBase Software</h1>
+				<p v-if="lang == 'ru'" class="font-weight-thin">Стоимость ПО определяется по запросу клиента, в зависимости от запрашиваемых характеристик. По вопросу приобретения ПО NitrosBase просьба связаться с нами по E-Mail sales@nitrosbase.ru или заполнить форму ниже.</p>
 				<p v-if="lang == 'en'" class="font-weight-thin">The cost of software is determined at the request of the client, depending on the requested characteristics. To purchase NitrosBase Multimodel software, please contact us by E-Mail sales@nitrosbase.ru or fill out the form below.</p>
 			</v-col>
 		</v-row>
@@ -90,7 +90,7 @@
 					<!-- :error-messages="v$.checkbox.$errors.map(e => e.$message)" -->
 					<!-- @change="v$.checkbox.$touch"
 					@blur="v$.checkbox.$touch" -->
-        <v-btn :disabled = disableBtn v-if="lang == 'en'" type="submit" class="mt-5" @click="SentMail()">Sent</v-btn>
+        <v-btn :disabled = disableBtn v-if="lang == 'en'" type="submit" class="mt-5" @click="SentMail()">Send</v-btn>
         <v-btn :disabled = disableBtn v-if="lang == 'ru'" type="submit" class="mt-5" @click="SentMail()">Отправить</v-btn>
       </v-col>
     </v-row>
@@ -108,7 +108,7 @@
             <v-spacer></v-spacer>
             <v-btn
               text="Вернуться на главную страницу"
-              @click="isActive.value = false"
+              @click="isActive.value = false, goToEl()"
             ></v-btn>
           </v-card-actions>
         </v-card>
@@ -120,7 +120,7 @@
             <v-spacer></v-spacer>
             <v-btn
               text="Back to home page"
-              @click="isActive.value = false"
+              @click="isActive.value = false, goToEl()"
             ></v-btn>
           </v-card-actions>
         </v-card>
@@ -181,6 +181,20 @@ export default {
 		}
 	},
   methods: {
+    goToEl() {;
+      let int = setInterval(()=> {        
+        console.log('goToEl');
+        if (document.querySelector('html').scrollTop > 0) {
+          document.querySelector('html').scrollTop = 0
+          clearInterval(int)
+        }else {
+          clearInterval(int)
+        }
+      },10)
+      // console.log('goToEl',document.querySelector('html').scrollTop) 
+      // window.scrollTo(0,0)
+      // window.location.href = 'http://www.nitrobase.ru';
+    },
     SentMail() {
       // console.log('SentMail Mail: ', this.email);
       // console.log('SentMail Name: ', this.firstname);
@@ -210,5 +224,7 @@ export default {
 </script>
 
 <style>
-
+.contactsW {
+  background-color: white;
+}
 </style>

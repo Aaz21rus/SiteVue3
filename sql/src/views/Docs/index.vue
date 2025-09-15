@@ -39,14 +39,14 @@ export default {
           {name: 'NITROSBASE SQL V2.5 Руководство администратора', href: 'NBSQL25-ADM-037.pdf'},
             {name: 'NITROSBASE SQL V2 Програмный интерфейс С/С++', href: 'NBSQL25-CPP-128.pdf'},
             {name: 'NITROSBASE SQL V2 Работа с графами', href: 'NBSQL25-GRA-095.pdf'},
-            {name: 'NITROSBASE SQL V2 Описание языка SQL', href: 'NBSQL25-SQL-024.pdf'},
+            {name: 'NITROSBASE SQL V2 Описание языка SQL', href: 'NBSQL26-SQL-001.pdf'},
             {name: 'Функциональные характеристики NitrosBase SQL', href: 'Функциональные характеристики NitrosBase SQL.pdf'},
           ],
           list: [
             {name: 'NITROSBASE SQL V2.5 Руководство администратора', href: 'NBSQL25-ADM-037.pdf'},
             {name: 'NITROSBASE SQL V2 Програмный интерфейс С/С++', href: 'NBSQL25-CPP-128.pdf'},
             {name: 'NITROSBASE SQL V2 Работа с графами', href: 'NBSQL25-GRA-095.pdf'},
-            {name: 'NITROSBASE SQL V2 Описание языка SQL', href: 'NBSQL25-SQL-024.pdf'},
+            {name: 'NITROSBASE SQL V2 Описание языка SQL', href: 'NBSQL26-SQL-001.pdf'},
             {name: 'Функциональные характеристики NitrosBase SQL', href: 'Функциональные характеристики NitrosBase SQL.pdf'},
           ]
         }

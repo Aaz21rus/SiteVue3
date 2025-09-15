@@ -32,7 +32,7 @@
                 v-if="GET_PAGE == 'sql'"
                 width="200"
                 height="50"           
-                src="../../assets/block1.svg"
+                src="../../assets/center.svg"
               ></v-img>
               <v-img
                 v-if="GET_PAGE == 'mm'"

@@ -46,9 +46,9 @@ import Docs from "../views/Docs/index.vue";
 // ]
 
 const router = createRouter({
-  // history: createWebHashHistory(),
-  // history: createWebHistory(import.meta.env.BASE_URL),
   history: createWebHashHistory(),
+  // history: createWebHistory(import.meta.env.BASE_URL),
+  // history: createWebHashHistory(),
   routes : [  
     {
       path: '/',

@@ -1,6 +1,6 @@
 <template>
-  <v-row class="d-flex flex-column">
-    <v-col  cols="12">
+  <v-row class="d-flex flex-column ">
+    <v-col  cols="12" class="nitrosBase">
       <!-- <v-row class="d-flex justify-center">
         <v-col id="content-wrapper"
         cols="8"      
@@ -10,7 +10,7 @@
       </v-row> -->
       <v-row class="d-flex justify-center bg-dblue">
         <v-col cols="8" class="py-16 px-0">
-          <h1 class="text-white text-h4 mb-15">NitrosBase SQL</h1>
+          <h1 class="text-white text-h4 mb-15">NitrosBase</h1>
           <p v-if="lang == 'ru'" class="text-white text-h5 mb-10">Высокопроизводительная реляционная СУБД для современных IT решений:</p>
           <p v-if="lang == 'en'" class="text-white text-h5 mb-10">High-performance relational database management system for modern IT solutions:</p>
           <v-row class="d-flex">
@@ -33,6 +33,13 @@
               <v-img src="../../assets/sqlsection1.svg"></v-img>
             </v-col>
           </v-row>
+        </v-col>
+      </v-row>
+      <v-row v-if="lang == 'ru'" class="d-flex justify-center bg-lgrey">
+        <v-col cols="8" class="py-16 px-0">
+          <p style="color: #444455; font-weight: 300;">
+            СУБД NitrosBase включена в Реестр Российского ПО. Реестровая запись №12426 от 30.12.2021 Произведена на основании поручения Министерства цифрового развития, связи и массовых коммуникаций Российской Федерации от 30.12.2021 по протоколу заседания экспертного совета от 27.12.2021 №1735пр
+          </p>
         </v-col>
       </v-row>
       <v-row class="d-flex justify-center">
@@ -134,7 +141,7 @@
                     </v-list-item>
                     <v-list-item density="compact" height="30">
                       <div class="d-flex align-center">
-                        <div class="color blue"></div><span>Postgre SQL</span>
+                        <div class="color blue"></div><span>PostgreSQL</span>
                       </div>
                     </v-list-item>
                     <v-list-item density="compact" height="30">
@@ -216,13 +223,24 @@
           </v-col>
         </v-col>
       </v-row>
-      <v-row class="d-flex justify-center">
+      <!-- <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0 d-flex justify-start scale">
           <v-col cols="6" class="pa-0">
             <h1 v-if="lang == 'ru'" class="text-red text-h4 font-weight-thin">Масштабируемость</h1>
             <h1 v-if="lang == 'en'" class="text-red text-h4 font-weight-thin">Scalability</h1>
             <v-col class="d-flex flex-column mt-10 pa-0">
               <p v-for="n in listScale" :key="n" class="backDot font-weight-thin" style="color: #444455;">{{n}}</p>
+            </v-col>
+          </v-col>
+        </v-col>
+      </v-row> -->
+      <v-row class="d-flex justify-center">
+        <v-col cols="8" class="py-16 px-0 d-flex justify-start extension">
+          <v-col cols="6" class="pa-0">
+            <h1 v-if="lang == 'ru'" class="text-red text-h4 font-weight-thin">Расширения SQL</h1>
+            <h1 v-if="lang == 'en'" class="text-red text-h4 font-weight-thin">SQL extensions</h1>
+            <v-col class="d-flex flex-column mt-10 pa-0">
+              <p v-for="n in listExtension" :key="n" class="backDot font-weight-thin" style="color: #444455;">{{n}}</p>
             </v-col>
           </v-col>
         </v-col>
@@ -237,19 +255,8 @@
             </v-col>
           </v-col>
         </v-col>
-      </v-row>
+      </v-row>     
       <v-row class="d-flex justify-center">
-        <v-col cols="8" class="py-16 px-0 d-flex justify-start extension">
-          <v-col cols="6" class="pa-0">
-            <h1 v-if="lang == 'ru'" class="text-red text-h4 font-weight-thin">Расширения SQL</h1>
-            <h1 v-if="lang == 'en'" class="text-red text-h4 font-weight-thin">SQL extensions</h1>
-            <v-col class="d-flex flex-column mt-10 pa-0">
-              <p v-for="n in listExtension" :key="n" class="backDot font-weight-thin" style="color: #444455;">{{n}}</p>
-            </v-col>
-          </v-col>
-        </v-col>
-      </v-row>
-      <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">
           <formContact />
         </v-col>
@@ -298,14 +305,12 @@ export default {
       listNames: [
         'высокая производительность',
         'надежность',
-        'распределенная обработка',
         'поддержка транзакций',
         'масштабируемость'
       ],
       listNamesEn: [
         'high performance',
         'reliability',
-        'distributed data processing',
         'transaction support',
         'scalability',
       ],

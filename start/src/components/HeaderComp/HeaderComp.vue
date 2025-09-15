@@ -14,13 +14,12 @@
           >
             <v-btn 
               v-if="n == 'nitros'" 
-              :href= "GET_PAGE =='start' ?  'https://nitrosbase.com/' : '#' " 
+              :href= "GET_PAGE =='start' ?  'https://nitrosdata.com/' : '#' " 
               :ripple=false 
               icon 
               width="200"
-              @click.prevent="GET_PAGE !='start' ? goTop() : $router.push('/start')" 
-                       
-            >
+              >
+              <!-- @click.prevent="GET_PAGE !='start' ? goTop() : $router.push('/start')"                         -->
               <v-img
                 v-if="GET_PAGE == 'start'"
                 width="200"
