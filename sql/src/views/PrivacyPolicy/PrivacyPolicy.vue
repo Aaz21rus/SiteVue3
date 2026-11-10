@@ -1,167 +1,150 @@
 <template>
   <v-main>
     <v-row class="d-flex justify-center pt-10">
-        <v-col cols="8">
-            <h1 class="text-h4">
-                Website Privacy Policy
-            </h1>
-            <p>                
-                Protecting privacy and personal data
-                NitrosData is committed to protecting your privacy and personal data. NitrosData applies a high level of protection of your privacy and personal data, and processes your personal data in accordance with applicable legislation and this Privacy Policy. “Personal data” means any information relating to an identified or identifiable natural person. This Privacy Policy provides you general information on how NitrosData processes your personal data related to the website www.nitrosbase.com or any of its sub-sites (hereinafter together referred to as “Site”).
-            </p>
-            <p>
-                The Site, NitrosData’s products or services may contain links to other companies’ websites and services that have their own privacy policies and/or the services of third parties installed on your device may allow access to information on your device. NitrosData advises you to read carefully the privacy policies of such third parties. NitrosData is not responsible for such third party service providers’ privacy practices or contents.
-            </p>
-            <p>
-                By using the Site and/or by submitting personal data to NitrosData, you understand and agree that your personal data may be processed as explained in this Privacy Policy. If you do not accept this Privacy Policy, NitrosData advises you not to use the Site or submit any personal data to NitrosData.
-            </p>
-            <p>
-				1. Controller of Personal Data
-            </p>
-            <p>
-				The controller for your personal data is NitrosData Corporation; for local country-specific NitrosData websites, jointly with its local NitrosData subsidiary (together “NitrosData”). You can reach the data controller at:
-            </p>
-            <p>
-                42, Bolshoy Blvd.1, office 336,
-                Moscow, 143026, Russia
-            </p>
-            <p>
-				2. Purpose of the processing of personal data and legal basis for processing
-            </p>
-            <p>
-				When using the Site, certain personal data that can be connected to you may be collected and processed.
-            </p>
-            <p>
-				Such personal data may be used for the following purposes, as necessary for NitrosData’s legitimate interests in connection to (one or more of which may apply simultaneously):
-            </p>
-			<p>
-                maintenance and development of the Site and NitrosData products and services;
-                marketing and communication purposes such as for conducting marketing research, direct marketing, automated marketing, informing you of new features, new products or launches, and special promotions;
-                provision of products and services such as for performing the contract between you and NitrosData, ensuring the functionality and security of NitrosData products and services, identifying you and preventing and investigating possible misuses; and for
-                statistical and analytical purposes.
-                If you communicate with us using the Site, and/or register as a user of the Site (where applicable), NitrosData may in some instances also process your personal data on the basis that such processing is necessary for the performance of a contract between you and NitrosData, preparatory measures in connection to the contract, or, in some instances, based on your consent.
-            </p>
-            <p>
-				To the extent NitrosData processes your personal data based on your consent, you have the right, at any time and free of charge, to withdraw the consent that you give for NitrosData to process your personal data. Please, note however, that such withdrawal may mean that you will no longer be able to use all the functionalities on the Site, or other products or services offered by NitrosData to you, since certain data processing activities relying on your consent may be an integral part of such functionalities, products or services.
-            </p>
-            <p>
-				3. Collected Personal Data
-            </p>
-            <p>
-				Personal data is typically collected when you use the Site, register into NitrosData’s products and services or otherwise interact with NitrosData. The personal data may include, among others, access times, the website you linked from, the links you use, the pages you visit, the content you view and such other behavioural information NitrosData receives through your browser.
-            </p>
-            <p>
-				NitrosData may further ask you to provide NitrosData with other kind of information, such as your name, e-mail address, street address, user names and passwords, consent, feedback, age, gender and other non-sensitive data. NitrosData wishes to emphasize that certain non-identifiable personal data may become identifiable when you provide NitrosData with your personal data.
-            </p>
-            <p>
-				4. Regular sources of data
-            </p>
-            <p>
-				The personal data is collected from the following sources:
-            </p>
-            <p>
-                - information provided by you or through your actions within the Site or otherwise contacting NitrosData;
-                - NitrosData’s subcontractors in relation to the provision of services with respect to the Site
-                - Publicly available sources
-            </p>
-            <p>
-				5. Regular disclosure of data and the transfer of data outside the EU or the EEA
-            </p>
-            <p>
-                The personal data may be disclosed by NitrosData to its group companies also outside the European Union (“EU”) or outside the European Economic Area (“EEA”) in accordance with a contract entered into between the relevant NitrosData entities, incorporating the European Commission’s Standard Contractual Clauses, which ensure that adequate data protection arrangements are in place. The personal data stored on the server will not be transferred outside the EU or the EEA.
-            </p>
-            <p>
-                NitrosData may disclose your personal data to authorized third parties who process personal data on NitrosData’s behalf for the purposes stated in this Privacy Policy. Your personal data may be processed by such authorized third parties also outside EU or EEA in accordance with a contract entered into between NitrosData and such authorized third party, incorporating the European Commission’s Standard Contractual Clauses, which ensure that adequate data protection arrangements are in place.
-            </p>
-            <p>
-                NitrosData may further conduct marketing and other communication jointly with NitrosData’s partners and in connection with this, NitrosData may combine information NitrosData has collected about you with information NitrosData’s partners have collected about you to e.g. avoid unnecessary communication and tailor NitrosData’s message to you.
-            </p>
-            <p>
-				In the event NitrosData sells, buys, merges or reorganizes in some other way, this may involve NitrosData disclosing personal data e.g. to potential and actual purchasers and their advisers.
-            </p>
-            <p>
-                In addition to the above NitrosData may be obliged to disclose your personal data to the authorities. NitrosData may also disclose and otherwise process your personal data, in accordance with applicable legislation, to defend its legitimate interests.
-            </p>
-            <p>
-                6. Principles of data security and data storage
-            </p>
-            <p>
-                The personal data will be mainly stored electronically. The personal data is stored in locked premises with restricted access and protected by a participant ID and a password. All physical copies of the personal data, if any, will be stored in locked premises. Only persons who need to process the personal data as part of their duties have access to and the right to process the information stored in the register.
-            </p>
-            <p>
-                NitrosData retains your personal data as long as it is necessary for the aforementioned purposes or as required by applicable laws. When such requirements no longer exist, your personal data will be deleted or anonymised in such a manner that it no longer can be connected to you.
-            </p>
-            <p>
-				7. Automated decision making
-            </p>
-            <p>
-				Personal data is not used for automated decision making having legal or similar consequences to you.
-            </p>
-            <p>
-                8. User’s rights
-            </p>
-            <p>
-                Right of access: You are entitled to inspect your personal data and to receive a written copy of the personal data. The inspection is free of charge.
-            </p>
-            <p>
-                Right to data portability: To the extent NitrosData processes your personal data based on your consent, or for the purposes of a contract between you and NitrosData, you are entitled to receive your personal data, which you have provided to NitrosData, in a structured, commonly used and machine-readable format and, when technically feasible, have the right to transmit those data to another controller without hindrance from NitrosData.
-            </p>
-            <p>
-                Right to object: You are entitled to object at any time to processing of your personal data for direct marketing purposes.
-            </p>
-            <p>
-                Right to request rectification, erasure or restriction: You are entitled to ask NitrosData to rectify or erase your personal data in case it is obsolete, irrelevant, incorrect, incomplete, otherwise inaccurate or due to other legally acceptable ground. You are also entitled to request restriction of processing of your personal data.
-            </p>
-            <p>
-                Official complaint: while NitrosData hopes to resolve any issue you may have with how NitrosData processes your personal data, you do also have the right to lodge an official complaint with your local national data protection supervisory authority.
-            </p>
-            <p>
-                If you wish to exercise your rights, please present a written request to the address stated in Section 11.
-            </p>
-            <p>
-                9. Use of Cookies
-            </p>
-            <p>
-                A cookie is typically a small piece of data sent to your computer device from a website and stored in your web browser while you are browsing a website. When you browse the same website again, the data stored in the cookie may be retrieved by the website to notify the website of your previous activity. To read more about these technologies and how they work, please see for example <a href="http://www.allaboutcookies.org">www.allaboutcookies.org</a>.
-            </p>
-            <p>
-                From time to time, a 'cookie' file may be placed on your computer to improve the effectiveness of this Site and/or NitrosData’s services to you. Most browsers are set to accept cookies. You can change your settings to refuse all cookies or to tell you when a cookie is being sent.
-            </p>
-            <p>
-                This Privacy Policy details how NitrosData utilizes cookies and cookie-like files and technologies on the Site. If you visit the Site and your browser settings accept cookies, NitrosData considers this as an express consent of NitrosData’s use of cookies.
-            </p>
-            <p>
-                Purposes of use of cookies
-                The use of certain cookies is necessary to run basic functions on the Site. These cookies are essential for running the Site and are needed to provide you a pleasant experience when visiting the Site.
-            </p>
-			<p>
-                NitrosData may also use cookies to provide better services and products to you. These cookies are used for e.g. site improvement, personalization and advertising. From your point of view this means that the Site may remember e.g. the language and country choices you have made. NitrosData does also analytical profiling to discover e.g. what is popular among users. NitrosData looks at where the content of the Site is accessed to help NitrosData arrange the Site for best possible user experience. NitrosData also counts clicks on “Like” and “Tweet” plugins and what content of the Site was shared or referenced. These cookies help make the content of the Site personalized, for example by showing you targeted banners and recommendations. NitrosData also looks at what kinds of references are used to reach the Site in order to evaluate the effectiveness of NitrosData’s campaigns and promotions. NitrosData uses these cookies to serve NitrosData ads from NitrosData.
-            </p>
-            <p>
-                The length of storage of information depends on the type of cookie used. Session cookies expire when the browser is closed, while persistent cookies have typical expiration dates between two months and a couple of years.
-            </p>
-            <p>
-                10. Website Analytics and Visitor Information
-            </p>
-            <p>
-                The Site uses a web analytics service provided, for example, by Google, Inc (“Google”). To read a statement on the web analytics service by Google, please click here: . By using the Site, you consent to the processing of data about you by Google in the manner and for the purposes set out in the above statement.
-            </p>
-            <p>
-				Third parties, such as advertisers, advertising networks and providers of tracking services, may set cookies on your device when you are visiting the Site, for example to provide you with targeted advertising or to compile statistics on the number of visitors on the Site. Since your web browser must request these advertisements from third parties’ servers, these third parties may view, modify or set their own cookies as if you had requested a webpage from the third parties’ website directly.
-            </p>
-            <p>
-				The Site uses social media plugins, such as the “Like” button provided by the social network facebook.com. The content of the social media plugins on the Site is from such social network(s) directly. When you visit the Site while logged into a social network, your browser establishes a direct connection with the social network’s servers. If you are logged out from the social network(s) while visiting Site, your browser sends the social network(s) a more limited information. The social media plugins on the Site are subject to the privacy terms and other terms and conditions of the relevant social media sites. The information collected by the social network(s) is not disclosed to NitrosData without your explicit consent.
-            </p>
-            <p>
-              11. Changes to this Privacy Policy
-            </p>
-            <p>
-				Please be aware that NitrosData may change this Privacy Policy from time to time. However, in the event of any material, adverse changes, NitrosData will post a notice informing of such changes both at the beginning of this Privacy Policy and on the Site’s home page. NitrosData advises you to visit this Privacy Policy from time to time to be aware of such changes.
-            </p>
-            <p>
-                Should you have any additional questions, please don’t hesitate to contact us through our customer service or by writing us to: <a href="mailto:info@nitrosbase.com">info@nitrosbase.com</a>.
-            </p>
-        </v-col>
+        <v-col v-if="lang == 'ru'" cols="8">
+            <a href="#" @click.prevent="$router.push('/')">Вернуться на главную</a>
+            <div class="policy-container">
+                <h1>Политика в отношении обработки персональных данных</h1>
+                
+                <!-- 1. Общие положения -->
+                <h2>1. Общие положения</h2>
+                <p>Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. № 152‑ФЗ «О персональных данных» (далее — Закон о персональных данных) и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных, предпринимаемые ООО «НИТРОСДЭЙТА РУС» (далее — Оператор).</p>
+                <p>1.1. Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.</p>
+                <p>1.2. Настоящая политика Оператора в отношении обработки персональных данных (далее — Политика) применяется ко всей информации, которую Оператор может получить о посетителях веб-сайта <a href="https://nitrosbase.ru/" target="_blank">https://nitrosbase.ru/</a>.</p>
+                
+                <!-- 2. Основные понятия -->
+                <h2>2. Основные понятия, используемые в Политике</h2>
+                <ul>
+                    <li>2.1. Автоматизированная обработка персональных данных — обработка персональных данных с помощью средств вычислительной техники.</li>
+                    <li>2.2. Блокирование персональных данных — временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных).</li>
+                    <li>2.3. Веб-сайт — совокупность графических и информационных материалов, а также программ для ЭВМ и баз данных, обеспечивающих их доступность в сети интернет по сетевому адресу <a href="https://nitrosbase.ru/" target="_blank">https://nitrosbase.ru/</a>.</li>
+                    <li>2.4. Информационная система персональных данных — совокупность содержащихся в базах данных персональных данных и обеспечивающих их обработку информационных технологий и технических средств.</li>
+                    <li>2.5. Обезличивание персональных данных — действия, в результате которых невозможно определить без использования дополнительной информации принадлежность персональных данных конкретному Пользователю.</li>
+                    <li>2.6. Обработка персональных данных — любое действие (операция) или совокупность действий (операций), совершаемых с использованием средств автоматизации или без использования таких средств с персональными данными, включая сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу, обезличивание, блокирование, удаление, уничтожение.</li>
+                    <li>2.7. Оператор — ООО «НИТРОСДЭЙТА РУС», самостоятельно или совместно с другими лицами организующее обработку персональных данных.</li>
+                    <li>2.8. Персональные данные — любая информация, относящаяся прямо или косвенно к определенному или определяемому Пользователю веб-сайта <a href="https://nitrosbase.ru/" target="_blank">https://nitrosbase.ru/</a></li>
+                    <li>2.9. Персональные данные, разрешенные для распространения — данные, доступ неограниченного круга лиц к которым предоставлен субъектом.</li>
+                    <li>2.10. Пользователь — любой посетитель веб-сайта <a href="https://nitrosbase.ru/" target="_blank">https://nitrosbase.ru/</a>.</li>
+                    <li>2.11. Предоставление персональных данных — действия, направленные на раскрытие персональных данных определенному лицу или кругу лиц.</li>
+                    <li>2.12. Распространение персональных данных — действия, направленные на раскрытие неопределенному кругу лиц, включая обнародование в СМИ, размещение в сетях.</li>
+                    <li>2.13. Трансграничная передача — передача персональных данных на территорию иностранного государства.</li>
+                    <li>2.14. Уничтожение персональных данных — действия, в результате которых персональные данные уничтожаются безвозвратно.</li>
+                </ul>
+                
+                <!-- 3. Основные права и обязанности Оператора -->
+                <h2>3. Основные права и обязанности Оператора</h2>
+                <h3>3.1. Оператор имеет право:</h3>
+                <ul>
+                    <li>получать от субъекта персональных данных достоверные информацию и/или документы, содержащие персональные данные;</li>
+                    <li>в случае отзыва субъектом персональных данных согласия на обработку персональных данных, а также направления обращения с требованием о прекращении обработки, Оператор вправе продолжить обработку без согласия субъекта при наличии оснований, указанных в Законе о персональных данных;</li>
+                    <li>самостоятельно определять состав и перечень мер, необходимых для обеспечения выполнения обязанностей, предусмотренных Законом о персональных данных.</li>
+                </ul>
+                <h3>3.2. Оператор обязан:</h3>
+                <ul>
+                    <li>предоставлять субъекту персональных данных по его просьбе информацию, касающуюся обработки его персональных данных;</li>
+                    <li>организовывать обработку персональных данных в порядке, установленном действующим законодательством РФ;</li>
+                    <li>отвечать на обращения и запросы субъектов персональных данных и их законных представителей;</li>
+                    <li>сообщать в уполномоченный орган по защите прав субъектов персональных данных необходимую информацию в течение 10 дней с даты получения запроса;</li>
+                    <li>публиковать или иным образом обеспечивать неограниченный доступ к настоящей Политике;</li>
+                    <li>принимать правовые, организационные и технические меры для защиты персональных данных от неправомерного доступа, уничтожения, изменения, блокирования, копирования, распространения и иных неправомерных действий;</li>
+                    <li>прекратить передачу (распространение, предоставление, доступ) персональных данных, прекратить обработку и уничтожить персональные данные в порядке и случаях, предусмотренных Законом о персональных данных;</li>
+                    <li>исполнять иные обязанности, предусмотренные Законом о персональных данных.</li>
+                </ul>
+                
+                <!-- 4. Основные права и обязанности субъектов персональных данных -->
+                <h2>4. Основные права и обязанности субъектов персональных данных</h2>
+                <h3>4.1. Субъекты персональных данных имеют право:</h3>
+                <ul>
+                    <li>получать информацию, касающуюся обработки его персональных данных, за исключением случаев, предусмотренных федеральными законами;</li>
+                    <li>требовать от оператора уточнения его персональных данных, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки;</li>
+                    <li>выдвигать условие предварительного согласия при обработке персональных данных в целях продвижения товаров, работ, услуг;</li>
+                    <li>на отзыв согласия на обработку персональных данных, а также на направление требования о прекращении обработки персональных данных;</li>
+                    <li>обжаловать в уполномоченный орган или суд неправомерные действия или бездействие Оператора;</li>
+                    <li>на осуществление иных прав, предусмотренных законодательством РФ.</li>
+                </ul>
+                <h3>4.2. Субъекты персональных данных обязаны:</h3>
+                <ul>
+                    <li>предоставлять Оператору достоверные данные о себе;</li>
+                    <li>сообщать Оператору об уточнении (обновлении, изменении) своих персональных данных.</li>
+                </ul>
+                <p>4.3. Лица, передавшие Оператору недостоверные сведения о себе либо сведения о другом субъекте персональных данных без согласия последнего, несут ответственность в соответствии с законодательством РФ.</p>
+                
+                <!-- 5. Принципы обработки -->
+                <h2>5. Принципы обработки персональных данных</h2>
+                <ul>
+                    <li>5.1. Обработка осуществляется на законной и справедливой основе.</li>
+                    <li>5.2. Ограничивается достижением конкретных, заранее определенных и законных целей. Не допускается обработка, несовместимая с целями сбора.</li>
+                    <li>5.3. Не допускается объединение баз данных, содержащих персональные данные, обработка которых осуществляется в несовместимых целях.</li>
+                    <li>5.4. Обработке подлежат только персональные данные, которые отвечают целям их обработки.</li>
+                    <li>5.5. Содержание и объем обрабатываемых данных соответствуют заявленным целям. Избыточность не допускается.</li>
+                    <li>5.6. При обработке обеспечивается точность, достаточность, актуальность данных. Оператор принимает меры по удалению или уточнению неполных или неточных данных.</li>
+                    <li>5.7. Хранение осуществляется в форме, позволяющей определить субъекта, не дольше, чем требуют цели обработки. По достижении целей или утраты необходимости персональные данные уничтожаются либо обезличиваются.</li>
+                </ul>
+                
+                <!-- 6. Цели обработки персональных данных (таблица) -->
+                <h2>6. Цели обработки персональных данных</h2>
+                <table class="data-table">
+                    <thead>
+                        <tr><th>Цель обработки</th><th>Персональные данные</th><th>Правовые основания</th><th>Виды обработки</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>предоставление доступа Пользователю к сервисам, информации и/или материалам, содержащимся на веб-сайте</td>
+                            <td>фамилия, имя, отчество; электронный адрес; номера телефонов</td>
+                            <td>Федеральный закон «Об информации, информационных технологиях и о защите информации» от 27.07.2006 N 149‑ФЗ</td>
+                            <td>Отправка информационных писем на адрес электронной почты</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- 7. Условия обработки -->
+                <h2>7. Условия обработки персональных данных</h2>
+                <ul class="legal-list">
+                    <li>7.1. С согласия субъекта персональных данных.</li>
+                    <li>7.2. Для достижения целей, предусмотренных международным договором или законом, осуществления функций, полномочий и обязанностей.</li>
+                    <li>7.3. Для осуществления правосудия, исполнения судебного акта.</li>
+                    <li>7.4. Для исполнения договора, стороной которого является субъект, а также для заключения договора по инициативе субъекта.</li>
+                    <li>7.5. Для осуществления прав и законных интересов оператора или третьих лиц либо достижения общественно значимых целей.</li>
+                    <li>7.6. Обработка общедоступных персональных данных.</li>
+                    <li>7.7. Обработка данных, подлежащих опубликованию или обязательному раскрытию в соответствии с федеральным законом.</li>
+                </ul>
+                
+                <!-- 8. Порядок сбора, хранения, передачи -->
+                <h2>8. Порядок сбора, хранения, передачи и других видов обработки персональных данных</h2>
+                <p>8.1. Оператор обеспечивает сохранность персональных данных и принимает все возможные меры, исключающие доступ неуполномоченных лиц.</p>
+                <p>8.2. Персональные данные Пользователя никогда, ни при каких условиях не будут переданы третьим лицам, за исключением случаев, связанных с исполнением действующего законодательства либо при даче согласия субъекта на передачу третьему лицу для исполнения обязательств по гражданско-правовому договору.</p>
+                <p>8.3. В случае выявления неточностей Пользователь может актуализировать их самостоятельно, направив Оператору уведомление на адрес электронной почты <a href="mailto:support@nitrosbase.ru">support@nitrosbase.ru</a> с пометкой «Актуализация персональных данных».</p>
+                <p>8.4. Срок обработки персональных данных определяется достижением целей, если иной срок не предусмотрен договором или законодательством. Пользователь может в любой момент отозвать согласие, направив уведомление на <a href="mailto:support@nitrosbase.ru">support@nitrosbase.ru</a>. с пометкой «Отзыв согласия на обработку персональных данных».</p>
+                <p>8.5. Информация, собираемая сторонними сервисами (платежные системы, средства связи и пр.), хранится и обрабатывается указанными лицами в соответствии с их политиками. Оператор не несет ответственность за действия третьих лиц.</p>
+                <p>8.6. Установленные субъектом запреты на передачу (кроме предоставления доступа) не действуют в случаях обработки в государственных, общественных и иных публичных интересах, определенных законодательством РФ.</p>
+                <p>8.7. Оператор при обработке персональных данных обеспечивает конфиденциальность персональных данных.</p>
+                <p>8.8. Оператор осуществляет хранение не дольше, чем этого требуют цели обработки, если срок не установлен федеральным законом или договором.</p>
+                <p>8.9. Условием прекращения обработки является достижение целей, истечение срока согласия, отзыв согласия субъектом, выявление неправомерной обработки.</p>
+                
+                <!-- 9. Перечень действий -->
+                <h2>9. Перечень действий, производимых Оператором с полученными персональными данными</h2>
+                <p>9.1. Оператор осуществляет сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление и уничтожение персональных данных.</p>
+                <p>9.2. Оператор осуществляет автоматизированную обработку персональных данных с получением и/или передачей информации по информационно-телекоммуникационным сетям или без таковой.</p>
+                
+                <!-- 10. Трансграничная передача -->
+                <h2>10. Трансграничная передача персональных данных</h2>
+                <p>10.1. Оператор до начала осуществления деятельности по трансграничной передаче персональных данных обязан уведомить уполномоченный орган по защите прав субъектов персональных данных о своем намерении.</p>
+                <p>10.2. Оператор до подачи уведомления обязан получить от органов власти иностранного государства, иностранных лиц, которым планируется трансграничная передача, соответствующие сведения.</p>
+                
+                <!-- 11. Конфиденциальность -->
+                <h2>11. Конфиденциальность персональных данных</h2>
+                <p>Оператор и иные лица, получившие доступ к персональным данным, обязаны не раскрывать третьим лицам и не распространять персональные данные без согласия субъекта персональных данных, если иное не предусмотрено федеральным законом.</p>
+                
+                <!-- 12. Заключительные положения -->
+                <h2>12. Заключительные положения</h2>
+                <p>12.1. Пользователь может получить любые разъяснения по вопросам обработки его персональных данных, обратившись к Оператору по электронной почте <a href="mailto:support@nitrosbase.ru">support@nitrosbase.ru</a>.</p>
+                <p>12.2. В данном документе будут отражены любые изменения политики обработки персональных данных Оператором. Политика действует бессрочно до замены новой версией.</p>
+                <p>12.3. Актуальная версия Политики в свободном доступе расположена в сети Интернет по адресу <a href="https://nitrosbase.ru/#/privacyPolicy" target="_blank">https://nitrosbase.ru/#/privacyPolicy</a>.</p>
+                
+                <div class="accent-badge small-note">
+                    Обратите внимание: Настоящая Политика применяется к обработке данных пользователей веб-сайта <a href="https://nitrosbase.ru/" target="_blank">https://nitrosbase.ru/</a>. Оператор — ООО «НИТРОСДЭЙТА РУС».
+                </div>
+            </div>
+        </v-col>        
     </v-row>
   </v-main>
   <footer class="d-flex bg-footer">
@@ -171,14 +154,20 @@
 
 <script>
 import FooterComp from "../../components/FooterComp/FooterComp.vue";
+import { mapState } from "vuex";
 export default {
     name: "PrivacyPolicy",
     components: {
         FooterComp
     },
+    computed: {
+        ...mapState(['lang']),
+    },
 }
 </script>
 
 <style>
-
+    ul {
+        list-style-type: none;
+    }
 </style>

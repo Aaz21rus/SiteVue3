@@ -1,6 +1,6 @@
 <template>
   <div class="contactsW pa-0">
-		<v-row>
+		<!-- <v-row>
 			<v-col class="pt-0">
         <h1 v-if="lang == 'ru'" id="price" class="mb-3 font-weight-thin text-red">Приобретение ПО NitrosBase</h1>
         <h1 v-if="lang == 'en'" id="price" class="mb-3 font-weight-thin text-red">Purchasing NitrosBase Software</h1>
@@ -86,10 +86,7 @@
 					:label= "lang == 'ru' ?  'Отправляя сообщение, я подтверждаю свое согласие на обработку моих персональных данных, указанных в форме, в целях и пределах, установленных законодательством РФ о персональных данных.' : 'By sending this message, I confirm my consent to the processing of my personal data specified in the form, for the purposes and extent established by the legislation of the Russian Federation on personal data.'"
 					required
           class="my-checkbox"
-					></v-checkbox>
-					<!-- :error-messages="v$.checkbox.$errors.map(e => e.$message)" -->
-					<!-- @change="v$.checkbox.$touch"
-					@blur="v$.checkbox.$touch" -->
+					></v-checkbox>					
         <v-btn :disabled = disableBtn v-if="lang == 'en'" type="submit" class="mt-5" @click="SentMail()">Send</v-btn>
         <v-btn :disabled = disableBtn v-if="lang == 'ru'" type="submit" class="mt-5" @click="SentMail()">Отправить</v-btn>
       </v-col>
@@ -97,8 +94,7 @@
     <v-dialog
       v-model="isActive"
       width="70%"
-      >
-      <!-- activator="parent" -->
+      >      
       <template v-slot:default="{ isActive }">
         <v-card v-if="lang == 'ru'" title="Спасибо">
           <v-card-text>
@@ -125,7 +121,18 @@
           </v-card-actions>
         </v-card>
       </template>            
-    </v-dialog> 
+    </v-dialog>  -->
+    <v-row>
+      <v-col
+        cols="12"
+        md="6"
+        class="d-flex flex-column"
+      >
+        <p class="emailTxt">
+          Если у вас возникли дополнительные вопросы, обращайтесь в нашу службу поддержки по следующему адресу: <a href="mailto:support@nitrosbase.ru">support@nitrosbase.ru</a>
+        </p>
+      </v-col>
+    </v-row>
   </div>
 </template>
 
@@ -226,5 +233,9 @@ export default {
 <style>
 .contactsW {
   background-color: white;
+}
+.emailTxt {
+  color: rgb(68, 68, 85);
+  /* font-weight: 100 !important; */
 }
 </style>

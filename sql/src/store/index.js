@@ -19,8 +19,10 @@ export default createStore({
           return [
             'nitros',
             'About',
-            'Download',
+            // 'Download',
+            // 'Price',
             'Documentation',
+            'Partners',
             'Contacts',
             'Русский',
           ]          
@@ -28,7 +30,9 @@ export default createStore({
         return [
           'nitros',
           'About',
-          'Download',
+          // 'Price',
+          // 'Download',
+          'Partners',
           'Contacts',
           'Русский',
         ]
