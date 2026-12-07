@@ -20,6 +20,7 @@
             md="3"
           >
             <v-card
+              :class="{ backY: partner.name === 'Yandex' }"
               class="partner-card d-flex flex-column align-center justify-center pa-4"
               height="180"
               elevation="0"
@@ -102,13 +103,11 @@ export default {
             en: "Technology partners",
           },
           items: [
-          /*
-          {
-            name: "Яндекс",
-            logo: yandexLogo,
-            url: "https://yandex.ru/",
-          },
-          */
+            {
+              name: "Yandex",
+              logo: yandexLogo,
+              url: "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1068692/",
+            },          
             {
               name: "Ассоциация компаний по развитию ИИ",
               logo: aaiLogo,

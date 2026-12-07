@@ -17,16 +17,19 @@ export default createStore({
       if (state.page != 'start') {
         return [
           'nitros',
-          'About',
-          'Download',
-          'Documentation',
-          'Contacts',
-          'Русский',
+            'About',
+            'Documentation',
+            'Partners',
+            'Contacts',
+            'Русский',
         ]
       } else {
         return [
             'nitros',
             'About',
+            'Documentation',
+            // 'Download',
+            'Partners',
             'Contacts',
             'Русский',
           ]

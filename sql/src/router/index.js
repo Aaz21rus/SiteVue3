@@ -7,47 +7,6 @@ import Partners from "../components/Partners/index.vue";
 import Agree from "../views/PrivacyPolicy/Agree.vue"
 import Cookie from "../views/PrivacyPolicy/Cookie.vue"
 
-// const routes = [  
-//   {
-//     path: '/',
-//     name: 'layout',
-//     redirect: { path: "/sql" },
-//     component: Layout,
-//     children: [
-//       {
-//         path: '/start',
-//         component: HomeView
-//       },
-//       {
-//         path: '/sql',
-//         component: Sql
-//       },
-//       {
-//         path: '/mm',
-//         component: Mm
-//       },
-//       {
-//         path: '/rdf',
-//         component: Rdf
-//       },
-//       {
-//         path: '/im',
-//         component: Im
-//       },
-//       {
-//         path: '/docs',
-//         component: Docs
-//       },
-//     ]
-//   },
-//   {
-//     path: '/privacyPolicy',
-//     name: 'PrivacyPolicy',
-//     component: PrivacyPolicy
-//   },
-  
-// ]
-
 const router = createRouter({
   history: createWebHashHistory(),
   // history: createWebHistory(import.meta.env.BASE_URL),

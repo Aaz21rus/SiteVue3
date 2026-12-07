@@ -1,0 +1,640 @@
+// ---------------------------------------------------------------------------
+// Палитра взята со страницы SQL (src/views/Sql/sql.scss):
+//   #306996 — тёмно-синий, #FF5512 — красный акцент, #F5F5F5 — светло-серая
+//   подложка, #444455 — основной текст, #C4C4C4 — границы, #B8BAC4 — серый.
+// ---------------------------------------------------------------------------
+$sql-blue: #306996;
+$sql-blue-dark: #244f70;
+$sql-red: #ff5512;
+$sql-grey-bg: #f5f5f5;
+$sql-text: #444455;
+$sql-text-muted: #6b6b7b;
+$sql-border: #c4c4c4;
+$sql-border-light: #e6e6ec;
+$sql-gray: #b8bac4;
+$sql-white: #ffffff;
+
+.main-page {
+    // .main-page — flex-элемент внутри v-main (d-flex justify-center),
+    // поэтому ширину задаём явно, иначе серая полоса не растянется на всю ширину
+    width: 100%;
+    // v-main выравнивает по центру по вертикали (align-items: center):
+    // без этого на высоких экранах страница «плавает» с белым зазором под шапкой
+    align-self: flex-start;
+    background-color: $sql-white;
+    color: $sql-text;
+}
+
+ul{
+    list-style-type: none;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #1a1b26;
+    color: #e5e5e5;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Навигация */
+.navbar {
+    background-color: $sql-blue;
+    border-bottom: 1px solid $sql-blue-dark;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    background-color: rgba(48, 105, 150, 0.95);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: $sql-white;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: $sql-gray;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: $sql-white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: $sql-grey-bg;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s, transform 0.1s;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: $sql-blue;
+    color: $sql-white;
+}
+
+.btn-primary:hover {
+    background-color: $sql-blue-dark;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid $sql-blue;
+    color: $sql-blue;
+}
+
+.btn-outline:hover {
+    background-color: $sql-blue;
+    color: $sql-white;
+}
+
+/* Заголовки секций */
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: $sql-text;
+    text-align: center;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: $sql-red;
+    margin: 0.5rem auto 0;
+}
+
+/* Карточки с ценами */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.pricing-card {
+    background: $sql-white;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid $sql-border;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(48, 105, 150, 0.18), 0 10px 10px -5px rgba(48, 105, 150, 0.12);
+    border-color: $sql-blue;
+}
+
+.pricing-card.popular {
+    border-color: $sql-red;
+    box-shadow: 0 0 0 1px $sql-red;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.pricing-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: $sql-text;
+    margin-bottom: 0.5rem;
+}
+
+.pricing-price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: $sql-blue;
+    margin-bottom: 0.5rem;
+}
+
+.pricing-period {
+    color: $sql-text-muted;
+    font-size: 0.875rem;
+}
+
+.pricing-features {
+    list-style: none;
+    margin: 1.5rem 0;
+    flex-grow: 1;
+}
+
+.pricing-features li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid $sql-border-light;
+    color: $sql-text;
+    display: flex;
+    align-items: center;
+}
+
+.pricing-features li::before {
+    content: '✓';
+    color: $sql-red;
+    font-weight: bold;
+    margin-right: 0.75rem;
+}
+
+.pricing-footer {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+/* Блок с информацией о поддержке и сроках */
+.info-box {
+    background: $sql-grey-bg;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid $sql-border;
+    margin: 2rem 0;
+}
+
+.info-box h3 {
+    color: $sql-blue;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.info-item {
+    background: $sql-white;
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 3px solid $sql-red;
+}
+
+.info-item strong {
+    color: $sql-red;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.badge {
+    display: inline-block;
+    background: $sql-red;
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-left: 0.5rem;
+}
+
+/* Документация — серая полоса на всю ширину, как bg-lgrey на странице SQL */
+.docs-section {
+    background: $sql-grey-bg;
+    border-bottom: 1px solid $sql-border;
+    padding: 3rem 0 2.5rem;
+}
+
+.docs-section .section-title {
+    margin-top: 0;
+}
+
+.docs-section .docs-grid {
+    margin-bottom: 0;
+}
+
+.docs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.doc-card {
+    background: $sql-white;
+    border: 1px solid $sql-border;
+    border-radius: 8px;
+    padding: 1.25rem;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.doc-card:hover {
+    border-color: $sql-blue;
+    transform: translateY(-3px);
+}
+
+.doc-card a {
+    color: $sql-text;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.doc-card a:hover {
+    color: $sql-blue;
+}
+
+/* Форма обратной связи (как на сайте) */
+.contact-form {
+    background: $sql-grey-bg;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid $sql-border;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: $sql-text;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    background: $sql-white;
+    border: 1px solid $sql-border;
+    border-radius: 6px;
+    color: $sql-text;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: $sql-blue;
+}
+
+/* Футер */
+.footer {
+    background: $sql-grey-bg;
+    border-top: 1px solid $sql-border;
+    padding: 2rem 0;
+    margin-top: 4rem;
+    text-align: center;
+    color: $sql-text-muted;
+}
+
+/* Хлебные крошки и мелкий текст */
+.legal-note {
+    font-size: 0.875rem;
+    color: $sql-text-muted;
+    background: $sql-white;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.highlight {
+    color: $sql-red;
+    font-weight: 600;
+}
+
+/* Реестровая запись */
+.registry-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    background: $sql-white;
+    border: 1px solid $sql-border;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 2rem 0;
+}
+
+.registry-badge {
+    background: $sql-grey-bg;
+    color: $sql-red;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+.registry-text {
+    color: $sql-text;
+}
+
+/* Cookie Banner Styles */
+.cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: $sql-white;
+    border-radius: 12px;
+    padding: 16px 24px;
+    box-shadow: 0 20px 40px rgba(48, 105, 150, 0.25), 0 0 0 1px $sql-blue;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    z-index: 1000;
+    animation: slideUp 0.5s ease;
+    border-left: 4px solid $sql-blue;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.cookie-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.cookie-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, $sql-blue, #4d86b3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: white;
+}
+
+.cookie-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.cookie-text p {
+    margin-bottom: 4px;
+    color: $sql-text;
+}
+
+.cookie-text small {
+    color: $sql-text-muted;
+    font-size: 13px;
+}
+
+.cookie-text a {
+    color: $sql-blue;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+}
+
+.cookie-text a:hover {
+    color: $sql-blue-dark;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.cookie-btn {
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+.cookie-btn-accept {
+    background: linear-gradient(135deg, $sql-blue, #4d86b3);
+    color: white;
+    box-shadow: 0 4px 12px rgba(48, 105, 150, 0.3);
+}
+
+.cookie-btn-accept:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(48, 105, 150, 0.4);
+}
+
+.cookie-btn-decline {
+    background: $sql-white;
+    color: $sql-text-muted;
+    border: 1px solid $sql-border;
+}
+
+.cookie-btn-decline:hover {
+    background: $sql-grey-bg;
+    color: $sql-text;
+}
+
+/* Privacy Page Styles */
+.main-page {
+    display: block;
+}
+
+.privacy-page {
+    display: none;
+    min-height: 100vh;
+    background: $sql-white;
+    color: $sql-text;
+}
+
+.privacy-page.active {
+    display: block;
+}
+
+.privacy-header {
+    background: linear-gradient(135deg, $sql-blue, $sql-blue-dark);
+    color: white;
+    padding: 60px 20px 40px;
+    text-align: center;
+}
+
+.privacy-header h1 {
+    font-size: 48px;
+    margin-bottom: 16px;
+    font-weight: 800;
+}
+
+.privacy-header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.privacy-content {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    color: $sql-text;
+}
+
+.privacy-content h1 {
+    font-size: 32px;
+    color: $sql-text;
+    margin: 30px 0 20px;
+}
+
+.privacy-content h2 {
+    font-size: 24px;
+    color: $sql-blue;
+    margin: 30px 0 15px;
+}
+
+.privacy-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.privacy-content a {
+    color: $sql-blue;
+    text-decoration: underline;
+}
+
+.privacy-content a:hover {
+    color: $sql-blue-dark;
+}
+
+.back-to-main {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: $sql-blue;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.back-to-main:hover {
+    color: $sql-blue-dark;
+    text-decoration: underline;
+}
+
+.privacy-footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid $sql-border;
+}
+
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .nav-links {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .cookie-banner {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+    .cookie-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .cookie-buttons {
+        justify-content: center;
+    }
+    .privacy-header h1 {
+        font-size: 32px;
+    }
+}

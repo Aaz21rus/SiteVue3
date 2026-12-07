@@ -1,16 +1,16 @@
 <template>
    <v-row class="d-flex flex-column">
     <v-col cols="12">
-      <v-row class="d-flex justify-center">
+      <!-- <v-row class="d-flex justify-center">
         <v-col id="content-wrapper" cols="8">
           <h1 @click="$router.push('/start'),setPage('start')">Mm</h1>
         </v-col>
-      </v-row>
+      </v-row> -->
       <v-row class="d-flex justify-center bg-dblue">
         <v-col cols="8" class="py-16 px-0">
           <h1 class="text-white text-h4 mb-15">NitrosBase Multimodel</h1>
-          <p v-if="GET_LANG == 'ru'" class="text-white text-h5 mb-10">Высокопроизводительная универсальная СУБД, обладающая всеми качествами, необходимыми для современных IT решений:</p>
-          <p v-if="GET_LANG == 'en'" class="text-white text-h5 mb-10">High-performance universal database for modern IT solutions:</p>
+          <p v-if="GET_LANG == 'ru'" class="text-white text-h5 mb-10">Высокопроизводительная универсальная СУБД для современных IT решений</p>
+          <p v-if="GET_LANG == 'en'" class="text-white text-h5 mb-10">High-performance universal database for modern IT solutions</p>
           <v-row class="d-flex">
             <v-col cols="12">
               <v-list class="bg-dblue">
@@ -195,7 +195,7 @@
           </div>
         </v-col>
       </v-row>
-      <v-row class="d-flex justify-center">
+      <!-- <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0 bg-img-json">
           <h1 v-if="GET_LANG == 'ru'" class="text-h4">JSON-документы</h1>
           <h1 v-if="GET_LANG == 'en'" class="text-h4">JSON documents</h1>
@@ -241,12 +241,12 @@
             </div>
           </v-sheet>
         </v-col>
-      </v-row>
-      <v-row class="d-flex justify-center bg-lgrey">
+      </v-row> -->
+      <!-- <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">
           <formContact />
         </v-col>
-      </v-row>
+      </v-row> -->
     </v-col>
    </v-row>
  
@@ -280,25 +280,25 @@ export default {
   data() {
     return {
       listNames: [
-        'Поддержка реляционной, графовой, документной модели данных',
+        'Поддержка реляционной и графовой моделей данных',
         'Высокая производительность на всех поддерживаемых моделях данных',
         'Масштабируемость, надежность',
       ],
       listNamesEn: [
-        'Support for relational, graph and document data models',
+        'Support for relational and graph data models',
         'High performance on any data model',
         'Scalability, reliability'
       ],
       versatility: [
-        'Работа с реляционными (SQL), графовыми (Graph-SQL), документными (JSON) данными.',
+        'Работа с реляционными (SQL) и графовыми (Graph-SQL).',
         'Быстрый отклик на всех моделях данных. Единое хранилище для всех данных.',
-        'Возможность выполнять SQL, графовые и JSON запросы к одним и тем же данным.',
+        'Возможность выполнять SQL, графовые к одним и тем же данным.',
         'Маппинг, встроенный в ядро NitrosBase, позволяющий переводить объекты из одной модели данных в другую.'
       ],
       versatilityEn: [
-        'Relational (SQL), graph (Graph-SQL) and documentary (JSON) data processing.',
+        'Relational (SQL), graph (Graph-SQL) data processing.',
         'Fast response on all data models.',
-        'SQL, Graph-SQL and JSON queries to the same data.',
+        'SQL, Graph-SQL queries to the same data.',
         'Mapping built into the core allows for data translation between the models.'
       ],
       scalability: [
