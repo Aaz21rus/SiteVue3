@@ -1,5 +1,5 @@
 <template>
-   <v-row class="d-flex flex-column">
+   <v-row class="nb-page d-flex flex-column">
     <v-col cols="12">
       <!-- <v-row class="d-flex justify-center">
         <v-col id="content-wrapper" cols="8">
@@ -8,9 +8,9 @@
       </v-row> -->
       <v-row class="d-flex justify-center bg-dblue">
         <v-col cols="8" class="py-16 px-0">
-          <h1 class="text-white text-h4 mb-15">NitrosBase Multimodel</h1>
-          <p v-if="GET_LANG == 'ru'" class="text-white text-h5 mb-10">Высокопроизводительная универсальная СУБД для современных IT решений</p>
-          <p v-if="GET_LANG == 'en'" class="text-white text-h5 mb-10">High-performance universal database for modern IT solutions</p>
+          <h1 class="text-white mb-15">NitrosBase</h1>
+          <p v-if="GET_LANG == 'ru'" class="text-white nb-lead mb-10">Высокопроизводительная универсальная СУБД для современных IT решений</p>
+          <p v-if="GET_LANG == 'en'" class="text-white nb-lead mb-10">High-performance universal database for modern IT solutions</p>
           <v-row class="d-flex">
             <v-col cols="12">
               <v-list class="bg-dblue">
@@ -28,10 +28,17 @@
           </v-row>
         </v-col>
       </v-row>
+      <v-row v-if="GET_LANG == 'ru'" class="d-flex justify-center">
+        <v-col cols="8" class="py-16 px-0">
+          <p style="color: #444455;">
+            СУБД NitrosBase включена в Реестр Российского ПО. Реестровая запись №4452 от 16.04.2018. Произведена на основании приказа Министерства цифрового развития, связи и массовых коммуникаций Российской Федерации от 12.04.2018 №157
+          </p>
+        </v-col>
+      </v-row>
       <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">
-          <h1 v-if="GET_LANG == 'ru'" class="text-black text-h5 mb-5">Сравнение NitrosBase с графовой СУБД</h1>
-          <h1 v-if="GET_LANG == 'en'" class="text-black text-h5 mb-5">NitrosBase and Neo4j performance сomparison</h1>
+          <h1 v-if="GET_LANG == 'ru'" class="text-black nb-h2 mb-5">Сравнение NitrosBase с графовой СУБД</h1>
+          <h1 v-if="GET_LANG == 'en'" class="text-black nb-h2 mb-5">NitrosBase and Neo4j performance сomparison</h1>
           <p v-if="GET_LANG == 'ru'">Время на запрос в миллисекундах NitroBase и Neo4j</p>
           <p v-if="GET_LANG == 'en'">Database query execution time (milliseconds)</p>
           <v-row class="pt-10">
@@ -75,11 +82,11 @@
                 <v-card-text class="py-0 d-flex flex-column justify-end">
                   <div class="color-container" >
                     <div class="color dark-blue "></div>
-                    <span>Neo4j</span>
+                    <span class="nb-caption">Neo4j</span>
                   </div>
                   <div class="color-container py-0">
                     <div class="color black "></div>
-                    <span>NitrosBase</span>
+                    <span class="nb-caption">NitrosBase</span>
                   </div>
                 </v-card-text>
               </v-card>
@@ -91,30 +98,30 @@
         <v-col cols="8" class="py-16 px-0">
           <v-row>
             <v-col cols="6" class="py-16 px-0">
-              <h1 v-if="GET_LANG == 'ru'" class="text-black text-h4 mb-13">Универсальность</h1>
-              <h1 v-if="GET_LANG == 'en'" class="text-black text-h4 mb-13">Versatility</h1>
+              <h1 v-if="GET_LANG == 'ru'" class="text-black nb-h2 mb-13">Универсальность</h1>
+              <h1 v-if="GET_LANG == 'en'" class="text-black nb-h2 mb-13">Versatility</h1>
               <v-list class="d-flex flex-column justify-space-between pa-0 w-75">
                 <v-list-item 
                   v-for="n in versatilityList" 
                   :key="n"
                   class="pl-0"
                 >
-                  <p class="props-feature" style="color: #444455; font-weight: 300;">
+                  <p class="props-feature" style="color: #444455;">
                     {{ n }}
                   </p>
                 </v-list-item>
               </v-list>
             </v-col>
             <v-col cols="6" class="py-16 px-0">
-              <h1 v-if="GET_LANG == 'ru'" class="text-black text-h4 mb-13">Масштабируемость, надежность</h1>
-              <h1 v-if="GET_LANG == 'en'" class="text-black text-h4 mb-13">Scalability, reliability</h1>
+              <h1 v-if="GET_LANG == 'ru'" class="text-black nb-h2 mb-13">Масштабируемость, надежность</h1>
+              <h1 v-if="GET_LANG == 'en'" class="text-black nb-h2 mb-13">Scalability, reliability</h1>
               <v-list class="d-flex flex-column justify-space-between pa-0 w-75">
                 <v-list-item 
                   v-for="n in scalabilityList" 
                   :key="n"
                   class="pl-0"
                 >
-                  <p class="props-feature" style="color: #444455; font-weight: 300;">
+                  <p class="props-feature" style="color: #444455;">
                     {{ n }}
                   </p>
                 </v-list-item>
@@ -125,21 +132,21 @@
       </v-row>
       <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">              
-          <h1 v-if="GET_LANG == 'ru'" class="text-h4">Архитектура</h1>
-          <p v-if="GET_LANG == 'ru'" class="mt-10">NitrosBase позволяет создавать единое хранилище для реляционных данных, графов и JSON-документов. Над этими данными Вы можете выполнять SQL, Graph-SQL и JSON запросы.</p>   
-          <h1  v-if="GET_LANG == 'en'" class="text-h4">Architecture</h1>
-          <p  v-if="GET_LANG == 'en'" class="mt-10">NitrosBase supports a single repository for relational data, graphs and JSON documents. You can perform SQL, Graph-SQL and JSON queries on the same data.</p>   
+          <h1 v-if="GET_LANG == 'ru'" class="nb-h2">Архитектура</h1>
+          <p v-if="GET_LANG == 'ru'" class="mt-10">NitrosBase позволяет создавать единое хранилище для реляционных данных и графов. Над этими данными Вы можете выполнять SQL и Graph-SQL запросы.</p>   
+          <h1  v-if="GET_LANG == 'en'" class="nb-h2">Architecture</h1>
+          <p  v-if="GET_LANG == 'en'" class="mt-10">NitrosBase supports a single repository for relational data and graphs. You can perform SQL and Graph-SQL on the same data.</p>   
         </v-col>
       </v-row>
       <v-row class="d-flex justify-center">
         <v-col cols="8" class="pt-16 px-0 bg-img">
-          <h1 v-if="GET_LANG == 'ru'" class="text-h4">Реляционная модель</h1>
-          <h1 v-if="GET_LANG == 'en'" class="text-h4">Relational model</h1>
-          <p v-if="GET_LANG == 'ru'" class="mt-7">Архитектура NitrosBase Multimodel разработана для полной поддержки реляционной модели данных и языка SQL. Для этой модели данные представлены в табличном виде.</p>
-          <p v-if="GET_LANG == 'en'" class="mt-7">The NitrosBase Multimodel architecture is designed to support the relational data model and SQL. Relational model represents data in tabular form.</p>
+          <h1 v-if="GET_LANG == 'ru'" class="nb-h2">Реляционная модель</h1>
+          <h1 v-if="GET_LANG == 'en'" class="nb-h2">Relational model</h1>
+          <p v-if="GET_LANG == 'ru'" class="mt-7">Архитектура NitrosBase разработана для полной поддержки реляционной модели данных и языка SQL. Для этой модели данные представлены в табличном виде.</p>
+          <p v-if="GET_LANG == 'en'" class="mt-7">The NitrosBase architecture is designed to support the relational data model and SQL. Relational model represents data in tabular form.</p>
           <v-img src="../../assets/multimodel/image1_2.png" class="mt-13" width="60%"></v-img>
           <v-sheet width="35%" class="bg-lgrey mt-16" color="#F1F3FA">
-            <div class="d-flex flex-column pa-5">
+            <div class="d-flex flex-column pa-5 nb-code">
               <p>SQL query</p>
               <br>
               <p>select</p>
@@ -153,8 +160,8 @@
       </v-row>
       <v-row class="d-flex justify-center">
         <v-col cols="8" class="pt-16 px-0">
-          <h1 v-if="GET_LANG == 'ru'" class="text-h4">Работа с графами</h1>
-          <h1 v-if="GET_LANG == 'en'" class="text-h4">Graph model</h1>
+          <h1 v-if="GET_LANG == 'ru'" class="nb-h2">Работа с графами</h1>
+          <h1 v-if="GET_LANG == 'en'" class="nb-h2">Graph model</h1>
           <p v-if="GET_LANG == 'ru'" class="mt-7">Для представления графовых данных используются специализированные структуры. При маппинге графовых данных, узлами графа являются записи в реляционных таблицах. Реляционные связи Foreign Key -> Primary Key автоматически могут быть интерпретированы как ребра графа. Промежуточные таблицы для связей многие ко многим также видны как ребра графа. Специальные структуры существенно ускоряют обработку графовых запросов, а также SQL JOIN запросов через промежуточные таблицы.</p>
           <p v-if="GET_LANG == 'en'" class="mt-7">Specialized structures are designed to represent graph data. When mapping graph data, the nodes are records in the relational tables. Relational links Foreign Key -> Primary Key can automatically be interpreted as the graph edges. The intermediate tables for many-to-many relationships are also visible as graph edges. Special indices significantly accelerate the graph query processing, as well as SQL JOIN operations.</p>
           <div class="d-flex mt-15">
@@ -170,7 +177,7 @@
           </div>
           <div class="d-flex mt-7 justify-space-between">
             <v-sheet width="49%" color="#F1F3FA">
-              <div class="d-flex flex-column pa-5">
+              <div class="d-flex flex-column pa-5 nb-code">
                 <p>Graph-SQL query</p>
                 <br>
                 <p>SELECT p1.name, p2.name as friendname, c1.model</p>
@@ -179,7 +186,7 @@
               </div>
             </v-sheet>
             <v-sheet width="49%" color="#F1F3FA">
-              <div class="d-flex flex-column pa-5">
+              <div class="d-flex flex-column pa-5 nb-code">
                 <p>SQL query</p>
                 <br>
                 <p>SELECT p1.name, p2.name as friendname, c1.model</p>
@@ -197,8 +204,8 @@
       </v-row>
       <!-- <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0 bg-img-json">
-          <h1 v-if="GET_LANG == 'ru'" class="text-h4">JSON-документы</h1>
-          <h1 v-if="GET_LANG == 'en'" class="text-h4">JSON documents</h1>
+          <h1 v-if="GET_LANG == 'ru'" class="nb-h2">JSON-документы</h1>
+          <h1 v-if="GET_LANG == 'en'" class="nb-h2">JSON documents</h1>
           <p v-if="GET_LANG == 'ru'" class="mt-7">JSON данные автоматически представляются в виде записей и связей, отражающих вложенность объектов или связи между объектами.</p>
           <p v-if="GET_LANG == 'en'" class="mt-7">JSON documents are automatically represented as  records and relationships reflecting the nesting of objects or relationships between objects.</p>
           <div class="d-flex mt-15 ga-15">
@@ -223,7 +230,7 @@
             </div>
           </div>
           <v-sheet width="50%" class="bg-lgrey mt-16" color="#F1F3FA">
-            <div class="d-flex flex-column pa-5">
+            <div class="d-flex flex-column pa-5 nb-code">
               <p>JSON документ</p>
               <br>
               <br>
@@ -342,19 +349,14 @@ export default {
       height: 15px;
     }
     span {
-      font-size: 17px;
-      line-height: 26px;
       color: #150232;
     }
   }
   .props-feature {
     padding-left: 20px;
-    background-image: url('../../assets/multimodel/blueDot.svg');
+    background-image: url('../../assets/blueDot.svg');
     background-position: left center;
     background-repeat: no-repeat;
-    font-weight: normal;
-    font-size: 16px;
-    line-height: 26px;
     color: #1A1835;
   }
   .bg-img {

@@ -1,5 +1,5 @@
 <template>
-  <v-row class="d-flex flex-column ">
+  <v-row class="nb-page d-flex flex-column">
     <v-col  cols="12" class="nitrosBase">
       <!-- <v-row class="d-flex justify-center">
         <v-col id="content-wrapper"
@@ -10,9 +10,9 @@
       </v-row> -->
       <v-row class="d-flex justify-center bg-dblue">
         <v-col cols="8" class="py-16 px-0">
-          <h1 class="text-white text-h4 mb-15">NitrosBase SQL</h1>
-          <p v-if="lang == 'ru'" class="text-white text-h5 mb-10">Высокопроизводительная реляционная СУБД для современных IT решений</p>
-          <p v-if="lang == 'en'" class="text-white text-h5 mb-10">High-performance relational database management system for modern IT solutions</p>
+          <h1 class="text-white mb-15">NitrosBase SQL</h1>
+          <p v-if="lang == 'ru'" class="text-white nb-lead mb-10">Высокопроизводительная реляционная СУБД для современных IT решений</p>
+          <p v-if="lang == 'en'" class="text-white nb-lead mb-10">High-performance relational database management system for modern IT solutions</p>
           <v-row class="d-flex">
             <v-col cols="6">
               <v-list
@@ -38,14 +38,14 @@
       <v-row v-if="lang == 'ru'" class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">
           <p style="color: #444455;">
-            СУБД NitrosBase включена в Реестр Российского ПО. Реестровая запись №12426 от 30.12.2021 Произведена на основании поручения Министерства цифрового развития, связи и массовых коммуникаций Российской Федерации от 30.12.2021 по протоколу заседания экспертного совета от 27.12.2021 №1735пр
+            СУБД NitrosBase SQL включена в Реестр Российского ПО. Реестровая запись №12426 от 30.12.2021. Произведена на основании поручения Министерства цифрового развития, связи и массовых коммуникаций Российской Федерации от 30.12.2021 по протоколу заседания экспертного совета от 27.12.2021 №1735пр
           </p>
         </v-col>
       </v-row>
       <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0">
-          <h1 v-if="lang == 'ru'" class="text-red text-h4 mb-13 ">Диалект SQL, совместимый с Microsoft Transact-SQL</h1>
-          <h1 v-if="lang == 'en'" class="text-red text-h4 mb-13 ">Microsoft Transact-SQL Compliant SQL Dialect</h1>
+          <h1 v-if="lang == 'ru'" class="text-black nb-h2 mb-13 ">Диалект SQL, совместимый с Microsoft Transact-SQL</h1>
+          <h1 v-if="lang == 'en'" class="text-black nb-h2 mb-13 ">Microsoft Transact-SQL Compliant SQL Dialect</h1>
           <v-list>
             <v-list-item 
               v-for="n in listDialect" 
@@ -61,8 +61,8 @@
       </v-row>
       <v-row class="d-flex justify-center bg-lgrey">
         <v-col cols="8" class="py-16 px-0">
-          <h1 v-if="lang == 'ru'" class="text-red text-h4 mb-13 ">Быстродействие</h1>
-          <h1 v-if="lang == 'en'" class="text-red text-h4 mb-13 ">Performance</h1>
+          <h1 v-if="lang == 'ru'" class="text-black nb-h2 mb-13 ">Быстродействие</h1>
+          <h1 v-if="lang == 'en'" class="text-black nb-h2 mb-13 ">Performance</h1>
           <v-row class="line">
             <v-col cols="6" class="py-0 px-0">
               <v-list class="bg-lgrey py-0 ">
@@ -136,17 +136,17 @@
                   <v-list class="bg-lgrey">
                     <v-list-item density="compact" height="30">
                       <div class="d-flex align-center">
-                        <div class="color red "> </div><span>NitrosBase</span>
+                        <div class="color red "> </div><span class="nb-caption">NitrosBase</span>
                       </div>
                     </v-list-item>
                     <v-list-item density="compact" height="30">
                       <div class="d-flex align-center">
-                        <div class="color blue"></div><span>PostgreSQL</span>
+                        <div class="color blue"></div><span class="nb-caption">PostgreSQL</span>
                       </div>
                     </v-list-item>
                     <v-list-item density="compact" height="30">
                       <div class="d-flex align-center">
-                        <div class="color gray"> </div><span>MS SQL</span>
+                        <div class="color gray"> </div><span class="nb-caption">MS SQL</span>
                       </div>
                     </v-list-item>
                   </v-list>
@@ -158,8 +158,8 @@
       </v-row>
       <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0">
-          <h1 v-if="lang == 'ru'"  class="text-red text-h4 mb-13 ">Транзакции</h1>
-          <h1 v-if="lang == 'en'" class="text-red text-h4 mb-13 ">Transactions</h1>
+          <h1 v-if="lang == 'ru'"  class="text-black nb-h2 mb-13 ">Транзакции</h1>
+          <h1 v-if="lang == 'en'" class="text-black nb-h2 mb-13 ">Transactions</h1>
           <v-col class="d-flex justify-space-between">
             <v-col cols="2" class="d-flex align-center flex-column">
               <v-img               
@@ -168,7 +168,7 @@
                 width="82"
               >
               </v-img>
-              <p class="text-center text-subtitle-2 mt-5" style="color: #444455;">Read Committed, Repeatable Read, Snapshot, Serializable</p>
+              <p class="text-center nb-caption mt-5" style="color: #444455;">Read Committed, Repeatable Read, Snapshot, Serializable</p>
             </v-col>
             <v-col cols="2" class="d-flex align-center flex-column">
               <v-img               
@@ -177,7 +177,7 @@
                 width="82"
               >
               </v-img>
-              <p class="text-center text-subtitle-2 mt-5" style="color: #444455;">Multi-Version concurrency Control (MVCC)</p>
+              <p class="text-center nb-caption mt-5" style="color: #444455;">Multi-Version concurrency Control (MVCC)</p>
             </v-col>
             <v-col cols="2" class="d-flex align-center flex-column">
               <v-img               
@@ -186,8 +186,8 @@
                 width="82"
               >
               </v-img>
-              <p v-if="lang == 'ru'" class="text-center text-subtitle-2 mt-5" style="color: #444455;">Быстрое обнаружение deadlock и управление откатами</p>
-              <p v-if="lang == 'en'" class="text-center text-subtitle-2 mt-5" style="color: #444455;">Fast deadlock detection and rollback management</p>
+              <p v-if="lang == 'ru'" class="text-center nb-caption mt-5" style="color: #444455;">Быстрое обнаружение deadlock и управление откатами</p>
+              <p v-if="lang == 'en'" class="text-center nb-caption mt-5" style="color: #444455;">Fast deadlock detection and rollback management</p>
             </v-col>
             <v-col cols="2" class="d-flex align-center flex-column">
               <v-img               
@@ -196,8 +196,8 @@
                 width="82"
               >
               </v-img>
-              <p v-if="lang == 'en'" class="text-center text-subtitle-2 mt-5" style="color: #444455;">Record level locking, timeout management</p>
-              <p v-if="lang == 'ru'" class="text-center text-subtitle-2 mt-5" style="color: #444455;">Локирование на уровне записи, управление временем ожидания</p>
+              <p v-if="lang == 'en'" class="text-center nb-caption mt-5" style="color: #444455;">Record level locking, timeout management</p>
+              <p v-if="lang == 'ru'" class="text-center nb-caption mt-5" style="color: #444455;">Локирование на уровне записи, управление временем ожидания</p>
             </v-col>
             <v-col cols="2" class="d-flex align-center flex-column">
               <v-img               
@@ -206,8 +206,8 @@
                 width="82"
               >
               </v-img>
-              <p v-if="lang == 'en'" class="text-center text-subtitle-2 mt-5" style="color: #444455;">Fast commit, rollback, garbage collection, logging, etc.</p>
-              <p v-if="lang == 'ru'" class="text-center text-subtitle-2 mt-5" style="color: #444455;">Быстрые синхронизация, commit, rollback, сборка мусора, журналирование</p>
+              <p v-if="lang == 'en'" class="text-center nb-caption mt-5" style="color: #444455;">Fast commit, rollback, garbage collection, logging, etc.</p>
+              <p v-if="lang == 'ru'" class="text-center nb-caption mt-5" style="color: #444455;">Быстрые синхронизация, commit, rollback, сборка мусора, журналирование</p>
             </v-col>            
           </v-col>
         </v-col>
@@ -215,8 +215,8 @@
       <v-row class="d-flex justify-center bg-lgrey reliability">
         <v-col cols="8" class="py-16 px-0 d-flex justify-end">
           <v-col cols="6" class="pa-0">
-            <h1 v-if="lang == 'en'" class="text-red text-h4 ">Reliability</h1>
-            <h1 v-if="lang == 'ru'" class="text-red text-h4 ">Надежность</h1>
+            <h1 v-if="lang == 'en'" class="text-black nb-h2 ">Reliability</h1>
+            <h1 v-if="lang == 'ru'" class="text-black nb-h2 ">Надежность</h1>
             <v-col class="d-flex flex-column mt-10 pa-0">
               <p v-for="n in reliabilityList" :key="n" class="backDot " style="color: #444455;">{{n}}</p>
             </v-col>
@@ -226,8 +226,8 @@
       <!-- <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0 d-flex justify-start scale">
           <v-col cols="6" class="pa-0">
-            <h1 v-if="lang == 'ru'" class="text-red text-h4 ">Масштабируемость</h1>
-            <h1 v-if="lang == 'en'" class="text-red text-h4 ">Scalability</h1>
+            <h1 v-if="lang == 'ru'" class="text-black nb-h2 ">Масштабируемость</h1>
+            <h1 v-if="lang == 'en'" class="text-black nb-h2 ">Scalability</h1>
             <v-col class="d-flex flex-column mt-10 pa-0">
               <p v-for="n in listScale" :key="n" class="backDot " style="color: #444455;">{{n}}</p>
             </v-col>
@@ -237,8 +237,8 @@
       <v-row class="d-flex justify-center">
         <v-col cols="8" class="py-16 px-0 d-flex justify-start extension">
           <v-col cols="6" class="pa-0">
-            <h1 v-if="lang == 'ru'" class="text-red text-h4 ">Расширения SQL</h1>
-            <h1 v-if="lang == 'en'" class="text-red text-h4 ">SQL extensions</h1>
+            <h1 v-if="lang == 'ru'" class="text-black nb-h2 ">Расширения SQL</h1>
+            <h1 v-if="lang == 'en'" class="text-black nb-h2 ">SQL extensions</h1>
             <v-col class="d-flex flex-column mt-10 pa-0">
               <p v-for="n in listExtension" :key="n" class="backDot " style="color: #444455;">{{n}}</p>
             </v-col>
@@ -248,8 +248,8 @@
       <v-row class="d-flex justify-center bg-lgrey unicode">
         <v-col cols="8" class="py-16 px-0 d-flex justify-end">
           <v-col cols="6" class="pa-0">
-            <h1 v-if="lang == 'ru'" class="text-red text-h4 ">Поддержка UNICODE</h1>
-            <h1 v-if="lang == 'en'" class="text-red text-h4 ">UNICODE support</h1>
+            <h1 v-if="lang == 'ru'" class="text-black nb-h2 ">Поддержка UNICODE</h1>
+            <h1 v-if="lang == 'en'" class="text-black nb-h2 ">UNICODE support</h1>
             <v-col class="d-flex flex-column mt-10 pa-0">
               <p v-for="n in listUnicode" :key="n" class="backDot " style="color: #444455;">{{n}}</p>
             </v-col>

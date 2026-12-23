@@ -16,21 +16,21 @@
         </h1>
 
         <p class="home-subtitle">
-            <template v-if="lang === 'en'">NitrosBase products for relational, graph and document data</template>
-            <template v-else>Продукты NitrosBase для реляционных, графовых и документных данных</template>
+            <template v-if="lang === 'en'">NitrosBase products for relational and graph data</template>
+            <template v-else>Продукты NitrosBase для реляционных и графовых данных</template>
         </p>
 
         <div class="home-cards">
             <!-- NitrosBase SQL -->
             <a
                 class="home-card"
-                href="#"
+                :href="sqlHref"
                 rel="noopener noreferrer"
-                @click.prevent="$router.push('/sql'), changePage('sql')"
+                target="_blank"
             >
-                <span class="home-card-logo">
+                <!-- <span class="home-card-logo">
                     <img :src="sqlLogo" alt="NitrosBase SQL">
-                </span>
+                </span> -->
                 <h2 class="home-card-title">NitrosBase SQL</h2>
                 <p v-if="lang === 'en'" class="home-card-desc">
                     High-performance relational database for modern IT solutions: high performance,
@@ -51,22 +51,22 @@
             <!-- NitrosBase Multimodel -->
             <a
                 class="home-card"
-                href="#"
+                :href="mmHref"
+                target="_blank"
                 rel="noopener noreferrer"
-                @click.prevent="$router.push('/mm'), changePage('mm')"
             >
-                <span class="home-card-logo">
+                <!-- <span class="home-card-logo">
                     <img :src="mmLogo" alt="NitrosBase Multimodel">
-                </span>
-                <h2 class="home-card-title">NitrosBase Multimodel</h2>
+                </span> -->
+                <h2 class="home-card-title">NitrosBase</h2>
                 <p v-if="lang === 'en'" class="home-card-desc">
                     High-performance universal database for processing relational, graph and document
                     data. Obtains high performance on all supported data models; provides scalability
                     and reliability.
                 </p>
                 <p v-else class="home-card-desc">
-                    Высокопроизводительная универсальная СУБД для работы с реляционной, графовой,
-                    документной моделями данных. Обладает высокой производительностью на всех
+                    Высокопроизводительная универсальная СУБД для работы с реляционной и графовой
+                    моделями данных. Обладает высокой производительностью на всех
                     поддерживаемых моделях; обеспечивает масштабируемость, надежность.
                 </p>
                 <span class="home-card-cta">
@@ -98,11 +98,13 @@ export default {
     },
     computed: {
         ...mapState(["lang"]),
-    },
-    methods: {
-        // Оставляем синхронизацию стора, как было на старой странице
-        changePage(page) {
-            this.$store.commit("SET_PAGE", page);
+        // Адреса страниц для открытия в новых вкладках.
+        // resolve учитывает режим истории (сейчас hash → "#/sql", "#/mm")
+        sqlHref() {
+            return this.$router.resolve("/sql").href;
+        },
+        mmHref() {
+            return this.$router.resolve("/mm").href;
         },
     },
 };

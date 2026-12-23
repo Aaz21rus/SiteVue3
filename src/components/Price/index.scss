@@ -34,12 +34,9 @@ ul{
     box-sizing: border-box;
 }
 
-body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-    background-color: #1a1b26;
-    color: #e5e5e5;
-    line-height: 1.6;
-}
+/* Шрифт сайта задаётся глобально в src/styles/typography.scss.
+   Раньше здесь был body { font-family: <системный стек> }, который
+   перебивал Roboto из Vuetify для всего сайта. */
 
 .container {
     max-width: 1200px;

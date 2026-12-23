@@ -1,0 +1,85 @@
+// ---------------------------------------------------------------------------
+// Единая типографика сайта.
+//
+// Проблема, которую решает файл: шрифт приходил из двух мест — Vuetify задаёт
+// Roboto на <html>, а body переопределялся системным стеком из index.scss
+// компонента Price. В итоге заголовки с классами text-* были Roboto, а текст —
+// Segoe UI / другой системный шрифт.
+//
+// Здесь: один шрифт (Roboto), одна шкала размеров для страниц продуктов.
+// Все размеры — в переменных, менять в одном месте.
+// ---------------------------------------------------------------------------
+
+:root {
+    --nb-font-sans: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    --nb-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+    // Шкала
+    --nb-h1-size: 34px;      // заголовок первого экрана
+    --nb-h1-line: 40px;
+    --nb-h2-size: 24px;      // заголовок секции
+    --nb-h2-line: 32px;
+    --nb-lead-size: 24px;    // подзаголовок первого экрана
+    --nb-lead-line: 32px;
+    --nb-text-size: 16px;    // основной текст, пункты списков
+    --nb-text-line: 26px;
+    --nb-caption-size: 14px; // подписи, легенды
+    --nb-caption-line: 22px;
+}
+
+body {
+    font-family: var(--nb-font-sans);
+    line-height: 1.6;
+}
+
+// Типографика страниц продуктов (SQL, MM).
+// Класс .nb-page вешается на корневой элемент страницы, чтобы правила
+// не расползались по всему приложению.
+.nb-page {
+    font-family: var(--nb-font-sans);
+
+    h1 {
+        margin: 0;
+        font-size: var(--nb-h1-size);
+        line-height: var(--nb-h1-line);
+        font-weight: 400;
+        letter-spacing: 0.25px;
+        text-transform: none;
+    }
+
+    // Заголовок секции: тот же h1, но меньшего размера
+    h1.nb-h2 {
+        font-size: var(--nb-h2-size);
+        line-height: var(--nb-h2-line);
+        letter-spacing: normal;
+    }
+
+    p {
+        font-size: var(--nb-text-size);
+        line-height: var(--nb-text-line);
+    }
+
+    // Подзаголовок первого экрана
+    p.nb-lead {
+        font-size: var(--nb-lead-size);
+        line-height: var(--nb-lead-line);
+    }
+
+    // Подписи к диаграммам, легенды
+    p.nb-caption,
+    .nb-caption {
+        font-size: var(--nb-caption-size);
+        line-height: var(--nb-caption-line);
+        font-weight: 500;
+        letter-spacing: 0.1px;
+    }
+
+    // Блоки кода (примеры SQL / Graph-SQL)
+    .nb-code,
+    .nb-code p {
+        font-family: var(--nb-font-mono);
+        font-size: var(--nb-caption-size);
+        line-height: 1.6;
+        letter-spacing: normal;
+    }
+}

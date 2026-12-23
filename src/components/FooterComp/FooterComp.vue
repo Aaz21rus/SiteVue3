@@ -12,7 +12,7 @@
           <span>ИНН 7729660520</span>
           <span>ОРГН 1107746578257</span>
         </p>
-        <div class="mb-2 d-flex justify-center flex-wrap"> 
+        <!-- <div class="mb-2 d-flex justify-center flex-wrap"> 
           <a 
             href="https://sk.ru/" 
             target="_blank" 
@@ -31,7 +31,7 @@
               src="../../assets/Sk__Resident_ru.png"
             ></v-img>
           </a>   
-        </div>
+        </div> -->
         <p class="polocyName d-flex flex-column align-center text-center">
           <a class="personal" href="#" @click.prevent="$router.push('/privacyPolicy')">Политика обработки персональных данных</a>
           <a class="personal" href="#" @click.prevent="$router.push('/Agree')">Согласие на обработку персональных данных</a>

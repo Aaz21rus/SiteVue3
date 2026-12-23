@@ -38,16 +38,16 @@ const routes = [
         component: Mm,
         meta: { product: 'mm' }
       },
-      {
-        path: '/rdf',
-        component: Rdf,
-        meta: { product: 'rdf' }
-      },
-      {
-        path: '/im',
-        component: Im,
-        meta: { product: 'im' }
-      },
+      // {
+      //   path: '/rdf',
+      //   component: Rdf,
+      //   meta: { product: 'rdf' }
+      // },
+      // {
+      //   path: '/im',
+      //   component: Im,
+      //   meta: { product: 'im' }
+      // },
       {
         name: 'Partners',
         path: '/partners',
@@ -88,7 +88,11 @@ const routes = [
 
 const router = createRouter({
   routes,
-  history: createWebHashHistory()
+  // Явная база: без аргумента vue-router берёт текущий pathname
+  // как базу (base = location.pathname + location.search), и любой
+  // случайный сегмент в адресе (например, "/+") навсегда остаётся
+  // в префиксе всех ссылок.
+  history: createWebHashHistory(process.env.BASE_URL)
 })
 
 // Держим page в сторе в соответствии с текущим маршрутом:

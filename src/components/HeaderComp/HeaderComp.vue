@@ -36,8 +36,8 @@
               <v-img
                 v-if="GET_PAGE == 'mm'"
                 width="200"
-                height="50"           
-                src="../../assets/block2.svg"
+                height="50"
+                src="../../assets/Nitrosbase.png"
               ></v-img>
               <v-img
                 v-if="GET_PAGE == 'rdf'"
@@ -73,8 +73,7 @@
                       is an experienced team of data experts that have been collaborating since the 1980s when we started our careers at the Kurchatov Institute Computing Center and include graduates of MIPT and MEPhI.
                     </p>
                     <p class="mt-2 text-subtitle-1">
-                      We have received several awards from prestigious Russian and international IT exhibitions and contests. NitrosData is a resident of the 
-                      <a href="https://sk.ru/" target="blank">Skolkovo Innovation Center</a>, member of the 
+                      We have received several awards from prestigious Russian and international IT exhibitions and contests. NitrosData is a member of the 
                       <a href="https://russoft.org//" target="blank">RUSSOFT association</a>.
                     </p>
                     <p class="mt-2 text-subtitle-1">
@@ -93,8 +92,7 @@
                       - команда опытных экспертов по управлению данными. Работаем вместе с конца 80-х годов прошлого века. В основе коллектива выпускники МФТИ и МИФИ. Начинали в Вычислительном центре Курчатовского института.
                     </p>
                     <p class="mt-2 text-subtitle-1">
-                      Мы неоднократно получали награды престижных российских и международных премий в сфере ИТ. <a href="https://nitrosdata.com/" target="blank">ООО «НИТРОСДЭЙТА РУС»</a> - резидент 
-                      <a href="https://sk.ru/" target="blank">инновационного центра Сколково</a>, действительный член 
+                      Мы неоднократно получали награды престижных российских и международных премий в сфере ИТ. <a href="https://nitrosdata.com/" target="blank">ООО «НИТРОСДЭЙТА РУС»</a> - действительный член 
                       <a href="https://russoft.org//" target="blank">ассоциации РУССОФТ</a>.
                     </p>
                     <p class="mt-2 text-subtitle-1">
